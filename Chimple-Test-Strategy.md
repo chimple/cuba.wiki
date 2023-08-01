@@ -45,6 +45,16 @@ Priority 2: Kannada
 2. 
 3. 
 
+# Curriculum Testing:
+Ownership - ?
+
+Priority 1: English, Maths, Hindi, Digital Skills
+Priority 2: Kannada
+
+## Description:
+1. 
+2. 
+3. 
 
 # Connectivity Testing:
 Ownership - ?
