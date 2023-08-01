@@ -5,22 +5,22 @@ Verify that the app installs correctly on supported devices and operating system
 Test the app on different devices, screen sizes, and resolutions to ensure compatibility.
 Check for installation and uninstallation without any issues
 
-REDMI9A M2006C3LI
-vivo Vivo 1820
-Oppo A12 CPH2083
-Oppo A5s (AX5s) CPH1909
-Redmi 9
-Oppo A3s CPH1803
-Oppo A15s
-Vivo Y12
-Realme Narzo 50i (edited) 
-Samsung m31 (Galaxy M31)
-Lenovo 7305X (Lenovo Tab M7)
-samsung m21 (Galaxy M21)
-samsung a21s (Galaxy A21s)
-OnePlus OP535DL1 (OnePlus Nord CE 2 Lite 5G)
-OnePlus OnePlusNordCE (OnePlus Nord CE 5G)
-OnePlus Nord (OnePlus Nord)
+* REDMI9A M2006C3LI
+* vivo Vivo 1820
+* Oppo A12 CPH2083
+* Oppo A5s (AX5s) CPH1909
+* Redmi 9
+* Oppo A3s CPH1803
+* Oppo A15s
+* Vivo Y12
+* Realme Narzo 50i (edited) 
+* Samsung m31 (Galaxy M31)
+* Lenovo 7305X (Lenovo Tab M7)
+* samsung m21 (Galaxy M21)
+* samsung a21s (Galaxy A21s)
+* OnePlus OP535DL1 (OnePlus Nord CE 2 Lite 5G)
+* OnePlus OnePlusNordCE (OnePlus Nord CE 5G)
+* OnePlus Nord (OnePlus Nord)
 
 ## Description of scenario's:
 1. 
