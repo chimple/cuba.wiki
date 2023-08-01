@@ -46,7 +46,7 @@ Priority 2: Kannada
 3. 
 
 # Curriculum Testing:
-Ownership - ?
+Ownership - Pratap
 
 Priority 1: English, Maths, Hindi, Digital Skills
 Priority 2: Kannada
@@ -57,7 +57,7 @@ Priority 2: Kannada
 3. 
 
 # Connectivity Testing:
-Ownership - ?
+Ownership - Pratap
 
 Test the app's behavior under various network conditions (Wi-Fi).
 Check for proper handling of connection drops and reconnection.
