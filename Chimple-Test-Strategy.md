@@ -23,10 +23,10 @@ Check for installation and uninstallation without any issues
 * OnePlus Nord (OnePlus Nord)
 
 ## Description:
-1. 
-2. 
-3. 
-
+1. Verify App Installation on Different OS Versions
+2. Verify App Uninstallation
+3. Test the app's behavior when updating from an older version to a newer version.
+4. Test the app's behavior when the device is experiencing low memory. (If there are any other app Open)
 
 
 # Functional Testing:
