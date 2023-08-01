@@ -22,7 +22,7 @@ Check for installation and uninstallation without any issues
 * OnePlus OnePlusNordCE (OnePlus Nord CE 5G)
 * OnePlus Nord (OnePlus Nord)
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
@@ -40,7 +40,7 @@ Check error handling and messages for user-friendly feedback.
 Priority 1: English, Maths, Hindi, Digital Skills
 Priority 2: Kannada
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
@@ -52,7 +52,7 @@ Ownership - ?
 Test the app's behavior under various network conditions (Wi-Fi).
 Check for proper handling of connection drops and reconnection.
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
@@ -64,7 +64,7 @@ Ownership - ?
 Validate the app's behavior when there is no internet connection.
 Check if offline data sync is accurate and reliable.
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
@@ -88,7 +88,7 @@ Evaluate the app's user interface for consistency, clarity, and ease of use.
 Verify that the app follows design guidelines and provides a smooth user experience.
 Check for accessibility features to support users with disabilities.
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
@@ -110,7 +110,7 @@ Test the app on low-end, mid-range, and high-end devices.
 Ensure the app performs well across different hardware configurations.
 Take any 3 devices and lets test and give our observation
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
@@ -119,7 +119,7 @@ Take any 3 devices and lets test and give our observation
 To ensure existing Chimple app can be upgraded to latest release app
 Ownership - ?
 
-## Description of scenario's:
+## Description:
 1. 
 2. 
 3. 
