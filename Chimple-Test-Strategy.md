@@ -69,7 +69,7 @@ Check for proper handling of connection drops and reconnection.
 
 
 # Offline Functionality Testing:
-Ownership - ?
+Ownership - Swetha
 
 Validate the app's behavior when there is no internet connection.
 Check if offline data sync is accurate and reliable.
@@ -92,7 +92,7 @@ Verify that the app saves its state and resumes correctly after interruptions.
 3. 
 
 # Usability Testing:
-Ownership - ?
+Ownership - Swetha
 
 Evaluate the app's user interface for consistency, clarity, and ease of use.
 Verify that the app follows design guidelines and provides a smooth user experience.
