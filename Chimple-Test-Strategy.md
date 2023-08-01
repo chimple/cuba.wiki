@@ -30,7 +30,7 @@ Check for installation and uninstallation without any issues
 
 
 # Functional Testing:
-Ownership - ?
+Ownership - Ashish M
 
 Validate all app features and functionalities against the requirements.
 Test UI elements, navigation, buttons, and links for proper functioning.
@@ -81,7 +81,7 @@ Check if offline data sync is accurate and reliable.
 
 
 # Interrupt Testing:
-Ownership - ?
+Ownership - Ashish M
 
 Test how the app behaves during incoming calls, notifications, and interruptions.
 Verify that the app saves its state and resumes correctly after interruptions.
