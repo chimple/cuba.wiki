@@ -105,13 +105,9 @@ Check for accessibility features to support users with disabilities.
 
 # Data transfer testing to Firebase
 
-Check that the app transfers  user data appropriately to firebase and no data is dropped
-
 ## Description of scenario's:
-1. 
-2. 
-3. 
-
+1. Validate that the data or event is successfully sent and received by Firebase Analytics or Firebase Realtime Database
+   Check key events like lessonend, first_open, gameEnd
 
 # App Performance Across Different Devices:
 Ownership - ?
