@@ -81,9 +81,14 @@ Validate the app's behavior when there is no internet connection.
 Check if offline data sync is accurate and reliable.
 
 ## Description:
-1. 
-2. 
-3. 
+1. Suppose when we down loaded the app , after new user  open that app, suddenly our internet connection was not there, on that time we can able to login or not.
+2. while we are playing one lesson card , no network and at all the user will struck there only or else the video will paly automatically or not
+3. If they don't have our internet connection , in this app  all chapters and lesson card can display or not
+4. while user are playng this app unfortuantely the andriod phone have net work issues even they will continue with a same speed or lessons can open with in a minutes.
+5. Some users will think even there is no network in some rural areas how can they children will learn these subjects or the app Even it can't open atleast home page also
+6. for example learning apps and some youtube videos even there is no internet connection also, it will paly some videos and lessons
+7. once we have to verify the app how much Mb and how it is consuming the data .
+8. even some lesson cards without network also, it  will play atleast some lessons and chapters. 
 
 
 # Interrupt Testing:
@@ -110,9 +115,13 @@ Verify that the app follows design guidelines and provides a smooth user experie
 Check for accessibility features to support users with disabilities.
 
 ## Description:
-1. 
-2. 
-3. 
+1. Principle that identifies the need for language , icons, symbolism and all other recurring elements  with in user interfaces to remain the same across different tasks.
+2. If new users  easily verify and it is eco friendly app,
+3. Asking participants to perform activities or specific tasks related to the product or service while their interactions and observed levels of the task.
+4. If he missed any letters or selecting colors and matching frames and letters , but immediately it will display and even the new user can't go to front levels.
+5. Labels- used by assistive technologies ,like voiceover and talkback.
+6. Hits area size and view of UI designs how easy the andriod app is to navigate or not
+7. New user also easily identify the colors and textback ground images and complete the task and getting from star of this task.
 
 # Data transfer testing to Firebase
 
