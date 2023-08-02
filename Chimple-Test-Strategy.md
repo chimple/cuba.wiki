@@ -93,9 +93,14 @@ Test how the app behaves during incoming calls, notifications, and interruptions
 Verify that the app saves its state and resumes correctly after interruptions.
 
 ## Description of scenario's:
-1. 
-2. 
-3. 
+1. Test if the user is able to interact with the app when notifications are received.
+2. Test if the user is able to interact with the app when user gets any calls.
+3. Check the behavior of the app when user gets flash messages.
+4. Verify if the data of the user is present even after switching between other apps and returning to chimple.
+5. Test the app behavior when the device goes to sleep and when reopened the app.
+6. When user opens the status bar in the device while using the app check the behavior of the app.
+7. Verify the behavior of the app when it is suddenly closed and reopened.  
+
 
 # Usability Testing:
 Ownership - Swetha
