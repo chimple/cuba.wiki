@@ -1,5 +1,5 @@
 # Installation and Compatibility Testing: 
-Ownership - Pratap
+Ownership - Pramod
 
 Verify that the app installs correctly on supported devices and operating systems.
 Test the app on different devices, screen sizes, and resolutions to ensure compatibility.
@@ -23,10 +23,15 @@ Check for installation and uninstallation without any issues
 * OnePlus Nord (OnePlus Nord)
 
 ## Description:
-1. Verify App Installation on Different OS Versions
-2. Verify App Uninstallation
-3. Test the app's behavior when updating from an older version to a newer version.
-4. Test the app's behavior when the device is experiencing low memory. (If there are any other app Open)
+1. Know what are the minimum requirements of the Android version, ram size, and local storage to install the Chimple(Cuba)
+2. Verify App Installation on Different OS Versions without any crashes
+3. Know the hidden features or required permission  of the mobile when we are installing the chimple(Cuba)
+4. Check Phone authentication and Google authentication are simple to use in all listed devices
+5. Test alignment of text, icons, and drop-downs in the process of installing and completing the creation of Chimple account
+6. Check Chimple icon and Name is coming in the Android menu
+7. Test the app's behavior when updating from an older version to a newer version.
+8. Test the app's behavior when the device is experiencing low memory. (If there are any other apps Open)
+9. Verify App Uninstallation
 
 
 # Functional Testing:
@@ -117,18 +122,25 @@ Ensure the app performs well across different hardware configurations.
 Take any 3 devices and lets test and give our observation
 
 ## Description:
-1. 
-2. 
-3. 
+1. Launch and Response time on each device
+2. Test Phone authentication and Gmail login time's taken by the devices
+3. Test the loading time of each screen on the different devices
+4. Chimple performance when a lot of other applications opened in the background
+5. Test the response time of each screen element (switching screen, header icons, home screen sub-tab, Drop-downs, Lesson card scrolling, opening lesson, etc)
+6. lesson's loading in the suggestions, liked, history, search
+7. Test the performance of each screen when the devices come back from the sleep mode
 
 # App upgrade testing:
 To ensure existing Chimple app can be upgraded to latest release app
 Ownership - ?
 
 ## Description:
-1. 
-2. 
-3. 
+1. Playstore update prompt when the update is available
+2. In-app update pop-up when the updates are available
+3. Test phone number and email authentication
+4. Check old profiles are present in the latest version after login
+5. Check all previous data is synced into the latest version of Chimple
+6. Test basic functionalities
 
 # Automation testing:
 TBD
