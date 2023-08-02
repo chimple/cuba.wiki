@@ -87,6 +87,7 @@ Priority 2: Kannada
   - Verify if the user is able unlock the parent lock.  
   - Test the functionality of Profile tab, Setting tab, Help tab and FAQ tab.
   - In profile tab check the functionality of add profile, delete profile and edit profile.
+  - In profile tab check the functionality of Progress report button.
   - In setting tab test the "Delete parent account" and "sign-out from parent account" Features.
   - In setting tab test the functionality of Sound and audio toggle button and the language dropdown.
   - Verify the links present in Help tab and FAQ tab.
