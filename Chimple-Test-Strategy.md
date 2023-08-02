@@ -172,7 +172,7 @@ Check for accessibility features to support users with disabilities.
    Check key events like lessonend, first_open, gameEnd
 
 # App Performance Across Different Devices:
-Ownership - ?
+Ownership - Pramod
 
 Test the app on low-end, mid-range, and high-end devices.
 Ensure the app performs well across different hardware configurations.
@@ -189,7 +189,7 @@ Take any 3 devices and lets test and give our observation
 
 # App upgrade testing:
 To ensure existing Chimple app can be upgraded to latest release app
-Ownership - ?
+Ownership - Pramod
 
 ## Description:
 1. Playstore update prompt when the update is available
