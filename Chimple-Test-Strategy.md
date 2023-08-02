@@ -57,9 +57,10 @@ Priority 1: English, Maths, Hindi, Digital Skills
 Priority 2: Kannada
 
 ## Description:
-1. 
-2. 
-3. 
+1. Varify whether we are able to Play all the subject with proper chapter name, lesson name in selected language  
+2. Varify is there any repeated content in same lesson
+3. Varify that we are able to enter right answer
+4. Varify the score should be replicated in LeaderBoard
 
 # Connectivity Testing:
 Ownership - Pratap
@@ -68,9 +69,9 @@ Test the app's behavior under various network conditions (Wi-Fi).
 Check for proper handling of connection drops and reconnection.
 
 ## Description:
-1. 
-2. 
-3. 
+1. Varify the app connectivity in different wifi networks
+2. Varify the behaviour of app in good and poor  wifi network
+3. Varify the app behavior when we lost the connection and Reconnected with same or different Wifi network 
 
 
 # Offline Functionality Testing:
