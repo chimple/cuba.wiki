@@ -153,13 +153,22 @@ Verify that the app follows design guidelines and provides a smooth user experie
 Check for accessibility features to support users with disabilities.
 
 ## Description:
-1. Principle that identifies the need for language , icons, symbolism and all other recurring elements  with in user interfaces to remain the same across different tasks.
-2. If new users  easily verify and it is eco friendly app,
-3. Asking participants to perform activities or specific tasks related to the product or service while their interactions and observed levels of the task.
-4. If he missed any letters or selecting colors and matching frames and letters , but immediately it will display and even the new user can't go to front levels.
-5. Labels- used by assistive technologies ,like voiceover and talkback.
-6. Hits area size and view of UI designs how easy the andriod app is to navigate or not
-7. New user also easily identify the colors and textback ground images and complete the task and getting from star of this task.
+The effectiveness of the system :
+1. Are content ,color ,icons , images used are visible  properly
+
+Efficiency:
+1. Little navigation should be required to reach UI Design , images  and scroll up and down  should be used infrequently.
+2. The uniformity of the format of  aplication, back ground colour  and screen displaying .
+
+Accuracy
+ 1. No broken images should be  present .
+ 2. Completely leadboards and chapters will come perfectly
+ 3. verify the tasks to assign numbers , and images and lesson cards , and homework.
+ 4. During the usability testing of these app are actually executed .
+
+User Friendliness:
+1. It helps to users should be provided for the users to understand the app
+2. New Alignment Tasks , played games and lesson cards it hepls in effective usability testing .
 
 # Data transfer testing to Firebase
 
