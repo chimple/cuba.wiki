@@ -107,10 +107,7 @@ Priority 2: Kannada
 6. Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard.
 7. Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'.
 8. Check whether we able to like the lesson in the popup.
-9. In home page if we click on liked button all liked lesson should display.
- 10. In home page if we click on played button all played lesson should display
- 11.Verify all the lesson card have subject name in home page.
- 12.Varify the stars in all played lesson cards.
+9. Varify the stars in all played lesson cards.
 
 
 # Connectivity Testing:
