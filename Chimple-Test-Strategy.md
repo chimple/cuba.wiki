@@ -123,15 +123,12 @@ Validate the app's behavior when there is no internet connection.
 Check if offline data sync is accurate and reliable.
 
 ## Description:
-1. Suppose when we down loaded the app , after new user  open that app, suddenly our internet connection was not there, on that time we can able to login or not.
-2. while we are playing one lesson card , no network and at all the user will struck there only or else the video will paly automatically or not
-3. If they don't have our internet connection , in this app  all chapters and lesson card can display or not
-4. while user are playng this app unfortuantely the andriod phone have net work issues even they will continue with a same speed or lessons can open with in a minutes.
-5. Some users will think even there is no network in some rural areas how can they children will learn these subjects or the app Even it can't open atleast home page also
-6. for example learning apps and some youtube videos even there is no internet connection also, it will paly some videos and lessons
-7. once we have to verify the app how much Mb and how it is consuming the data .
-8. even some lesson cards without network also, it  will play atleast some lessons and chapters. 
-
+1. Varify we are able to access the home page when we are in offline
+2. Varify that we are able to play the previosly played lesson in the home page
+3. Check whether able to like the lesson in offline
+4. Check whether can we play new lesson which is not played previosly
+5. Check whether user can access leader board
+6. Validate whether scores are adding in leader board
 
 # Interrupt Testing:
 Ownership - Ashish M
