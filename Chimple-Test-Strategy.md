@@ -99,10 +99,10 @@ Priority 1: English, Maths, Hindi, Digital Skills
 Priority 2: Kannada
 
 ## Description:
-1. Varify whether we are able to Play all the subject with proper chapter name, lesson name in selected language  
-2. Varify is there any repeated content in same lesson
-3. Varify that we are able to enter right answer
-4. Varify the score should be replicated in LeaderBoard
+1. Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language  
+2. Verify is there any repeated content in same lesson
+3. Verify that we are able to enter right answer
+4. Verify the score should be replicated in LeaderBoard
 
 # Connectivity Testing:
 Ownership - Pratap
@@ -115,7 +115,6 @@ Check for proper handling of connection drops and reconnection.
 2. Varify the behaviour of app in good and poor  wifi network
 3. Varify the app behavior when we lost the connection and Reconnected with same or different Wifi network 
 
-
 # Offline Functionality Testing:
 Ownership - Swetha
 
@@ -123,8 +122,8 @@ Validate the app's behavior when there is no internet connection.
 Check if offline data sync is accurate and reliable.
 
 ## Description:
-1. Varify we are able to access the home page when we are in offline
-2. Varify that we are able to play the previosly played lesson in the home page
+1. Verify we are able to access the home page when we are in offline
+2. Verify that we are able to play the previosly played lesson in the home page
 3. Check whether able to like the lesson in offline
 4. Check whether can we play new lesson which is not played previosly
 5. Check whether user can access leader board
