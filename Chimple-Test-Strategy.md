@@ -111,9 +111,9 @@ Test the app's behavior under various network conditions (Wi-Fi).
 Check for proper handling of connection drops and reconnection.
 
 ## Description:
-1. Varify the app connectivity in different wifi networks
-2. Varify the behaviour of app in good and poor  wifi network
-3. Varify the app behavior when we lost the connection and Reconnected with same or different Wifi network 
+1. Verify the app connectivity in different wifi networks
+2. Verify the behaviour of app in good and poor  wifi network
+3. Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network 
 
 # Offline Functionality Testing:
 Ownership - Swetha
