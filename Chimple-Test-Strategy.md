@@ -99,10 +99,19 @@ Priority 1: English, Maths, Hindi, Digital Skills
 Priority 2: Kannada
 
 ## Description:
-1. Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language  
-2. Verify is there any repeated content in same lesson
-3. Verify that we are able to enter right answer
-4. Verify the score should be replicated in LeaderBoard
+1. Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language.  
+2. Verify is there any repeated content in same lesson.
+3. Verify that we are able to enter right answer.
+4. Check whether all the lesson have correct Audio and Image.
+5. Validate the emoji's after comlietion of every level in the lesson.
+6. Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard.
+7. Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'.
+8. Check whether we able to like the lesson in the popup.
+9. In home page if we click on liked button all liked lesson should display.
+10. In home page if we click on played button all played lesson should display.
+11.Verify all the lesson card have subject name in home page.
+12.Varify the stars in all played lesson cards.
+
 
 # Connectivity Testing:
 Ownership - Pratap
@@ -111,9 +120,9 @@ Test the app's behavior under various network conditions (Wi-Fi).
 Check for proper handling of connection drops and reconnection.
 
 ## Description:
-1. Verify the app connectivity in different wifi networks
-2. Verify the behaviour of app in good and poor  wifi network
-3. Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network 
+1. Verify the app connectivity in different wifi networks.
+2. Verify the behaviour of app in good and poor wifi network.
+3. Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network.
 
 # Offline Functionality Testing:
 Ownership - Swetha
