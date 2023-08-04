@@ -23,15 +23,32 @@ Check for installation and uninstallation without any issues
 * OnePlus Nord (OnePlus Nord)
 
 ## Description:
-1. Know what are the minimum requirements of the Android version, ram size, and local storage to install the Chimple(Cuba)
-2. Verify App Installation on Different OS Versions without any crashes
-3. Know the hidden features or required permission  of the mobile when we are installing the chimple(Cuba)
-4. Check Phone authentication and Google authentication are simple to use in all listed devices
-5. Test alignment of text, icons, and drop-downs in the process of installing and completing the creation of Chimple account
-6. Check Chimple icon and Name is coming in the Android menu
-7. Test the app's behavior when updating from an older version to a newer version.
-8. Test the app's behavior when the device is experiencing low memory. (If there are any other apps Open)
-9. Verify App Uninstallation
+**Installation Process Verification**
+* we should able to install Chimple on Android version 5.1 and above all
+* verify installation from play store and another source
+* Verify the installation process starts without any errors or crashes in all diffrent android devices
+* verify if any specific errors or permission is required for specific devices 
+* verify what permissions are required to install in various devices' storage usage, and internet usage, allow the notification
+* Check for any specific Android requirements and verify if they are met during installation.
+* Verify once the installation is completed chimple app icon and Name should come in Android menu
+* Verify the time taken to install in all different sizes of ram and Android devices(it should be a smooth installation)
+* Verify the error messages are meaningful and understandable when the app fails
+
+
+**Compatibility**
+* verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1)
+* Test the app installation in different language settings to verify the language support.
+* Test the app behavior when it's running on low memory and lower android 
+* Verify the UI elements adjust and layout properly coming in various Android devices and screen sizes 
+* We should not change chimple language to mobile selected language 
+* Evaluate the app's responsiveness and smoothness by using the main functionality and basic functionality
+* Verify that the app does not consume excessive ram, storage, battery, and internet 
+
+
+**Uninstallation**
+* Verify app uninstallation without any error 
+* Verify the smooth uninstallation 
+* Verify app is not leaving any data after uninstallation
 
 
 # Functional Testing:
