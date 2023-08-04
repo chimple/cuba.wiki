@@ -176,6 +176,7 @@ Verify that the app follows design guidelines and provides a smooth user experie
 Check for accessibility features to support users with disabilities.
 
 ## Description:
+
 1.verify users can easily  able to login with phone number or using gmail.
 2. verify user should using the app ecofriendly.
 3.check whether user can  enter the child name or child age easily.
