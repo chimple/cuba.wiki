@@ -177,14 +177,14 @@ Check for accessibility features to support users with disabilities.
 
 ## Description:
 
-1.verify users can easily  able to login with phone number or using gmail.
+1. verify users can easily  able to login with phone number or using gmail.
 2. verify user should using the app ecofriendly.
-3.check whether user can  enter the child name or child age easily.
-4.verify users can understand the most imorant features are there .
-5.verify if users are able to create profile or editing profile easily.
+3. check whether user can  enter the child name or child age easily.
+4. verify users can understand the most imorant features are there .
+5. verify if users are able to create profile or editing profile easily.
 6. check user is able to play lessons .
 7. check if users are able to access parents features.
-8.verify users  is complete their task easily .
+8. verify users  is complete their task easily .
 
 # Data transfer testing to Firebase
 
