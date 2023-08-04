@@ -176,26 +176,14 @@ Verify that the app follows design guidelines and provides a smooth user experie
 Check for accessibility features to support users with disabilities.
 
 ## Description:
-login:
-1.user is able to open the login or not
-2.if user is getting homepage  display or not
-Profile login screen.
-1. If users should see all profiles or not
-Serach screen:
-If user is able to search every chapters and lesson cards or not.
-The effectiveness of the system :
-.Are content ,color ,icons , images used are visible  properly
-Efficiency:
-.Little navigation should be required to reach UI Design , images  and scroll up and down  should be used infrequently.
-. the uniformity of the format of  aplication, back ground colour  and screen displaying .
-Accuracy
- . no broken images should be  present .
- . completely leadboards and chapters will come perfectly
- .  verify the tasks to assign numbers , and images and lesson cards , and homework.
- . during the usability testing of these app are actually executed .
-User Friendliness:
-.It helps to users should be provided for the users to understand the app
-. New Alignment Tasks , played games and lesson cards it hepls in effective usability testing
+1.verify users can easily  able to login with phone number or using gmail.
+2. verify user should using the app ecofriendly.
+3.check whether user can  enter the child name or child age easily.
+4.verify users can understand the most imorant features are there .
+5.verify if users are able to create profile or editing profile easily.
+6. check user is able to play lessons .
+7. check if users are able to access parents features.
+8.verify users  is complete their task easily .
 
 # Data transfer testing to Firebase
 
