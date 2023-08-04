@@ -211,13 +211,20 @@ Ensure the app performs well across different hardware configurations.
 Take any 3 devices and lets test and give our observation
 
 ## Description:
-1. Launch and Response time on each device
-2. Test Phone authentication and Gmail login time's taken by the devices
-3. Test the loading time of each screen on the different devices
-4. Chimple performance when a lot of other applications opened in the background
-5. Test the response time of each screen element (switching screen, header icons, home screen sub-tab, Drop-downs, Lesson card scrolling, opening lesson, etc)
-6. lesson's loading in the suggestions, liked, history, search
-7. Test the performance of each screen when the devices come back from the sleep mode
+* Verify Launch and Response time
+* Verify the time chimple takes for the app to launch on different devices.
+* Verify that the chimple responds quickly and doesn't feel sluggish on all screens
+* Verify the smoothness of scrolling lesson cards, 
+* Verify Navigating Home screen, Homework, Search, Subject 
+* Verify that there are no lags or jitters during scrolling and navigating from each screen
+* Verify the app performance when more apps are opened in the background and verify Chimple is running smooth 
+* Verify the response of chimple when we turn off the internet and turn on it
+* Verify when the internet is switched chimple is slugging or crashing or freezing
+* Verify the chimple performance when we bought back chimple from recent apps 
+* Verify the chimple performance when we bought back chimple from sleep 
+* Verify Chimple is taking advantage of high-end devices and running smoothly 
+* Verify that the chimple UI elements adapt correctly to different screen sizes and orientations in different Android's
+
 
 # App upgrade testing:
 To ensure existing Chimple app can be upgraded to latest release app
