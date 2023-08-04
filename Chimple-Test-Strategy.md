@@ -24,7 +24,7 @@ Check for installation and uninstallation without any issues
 
 ## Description:
 **Installation Process Verification**
-* we should able to install Chimple on Android version 5.1 and above all
+* verify we should able to install Chimple on Android version 5.1 and above all
 * verify installation from play store and another source
 * Verify the installation process starts without any errors or crashes in all diffrent android devices
 * verify if any specific errors or permission is required for specific devices 
