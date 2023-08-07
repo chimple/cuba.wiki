@@ -94,7 +94,7 @@
 | 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language. |  |  
 | 2.  | Verify is there any repeated content in same lesson. |  |
 | 3.  | Verify that we are able to enter right answer. |  |
-| 4.  | Check whether all the lesson have correct Audio and Image. |  |
+| 4.  | Check whether all the lesson have correct Audio and Image. | - [ ] |
 | 5.  | Validate the emoji's after comlietion of every level in the lesson. | Pass |
 | 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. | Pass |
 | 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. | Pass |
