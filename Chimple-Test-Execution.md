@@ -2,7 +2,7 @@
 ***
 ## Description:
 **Installation Process Verification**
-| No. | Desc |              |
+| No. | Desc |  Pass/Fail            |
 |------------------------|---------------|-----------|
 | 1. |Verify we should able to install Chimple on Android version 5.1 and above all |              |
 | 2. |Verify installation from the play store and another source |              |
