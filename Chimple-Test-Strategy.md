@@ -24,31 +24,31 @@ Check for installation and uninstallation without any issues
 
 ## Description:
 **Installation Process Verification**
-* verify we should able to install Chimple on Android version 5.1 and above all
-* verify installation from play store and another source
-* Verify the installation process starts without any errors or crashes in all diffrent android devices
-* verify if any specific errors or permission is required for specific devices 
-* verify what permissions are required to install in various devices' storage usage, and internet usage, allow the notification
-* Check for any specific Android requirements and verify if they are met during installation.
-* Verify once the installation is completed chimple app icon and Name should come in Android menu
-* Verify the time taken to install in all different sizes of ram and Android devices(it should be a smooth installation)
-* Verify the error messages are meaningful and understandable when the app fails
+1. verify we should able to install Chimple on Android version 5.1 and above all
+1. verify installation from the play store and another source
+1. Verify the installation process starts without any errors or crashes in all different android devices
+1. verify if any specific errors or permission is required for specific devices 
+1. verify what permissions are required to install in various devices' storage usage and internet usage, allow the notification
+1. Check for any specific Android requirements and verify if they are met during installation.
+1. Verify once the installation is completed chimple app icon and Name should come in the Android menu
+1. Verify the time taken to install in all different sizes of ram and Android devices(it should be a smooth installation)
+1. Verify the error messages are meaningful and understandable when the app fails
 
 
 **Compatibility**
-* verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1)
-* Test the app installation in different language settings to verify the language support.
-* Test the app behavior when it's running on low memory and lower android 
-* Verify the UI elements adjust and layout properly coming in various Android devices and screen sizes 
-* We should not change chimple language to mobile selected language 
-* Evaluate the app's responsiveness and smoothness by using the main functionality and basic functionality
-* Verify that the app does not consume excessive ram, storage, battery, and internet 
+1. verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1)
+1. Test the app installation in different language settings to verify the language support.
+1. Test the app behavior when it's running on low memory and lower android 
+1. Verify the UI elements adjust and layout is properly coming in various Android devices and screen sizes 
+1. We should not change chimple language to mobile selected language 
+1. Evaluate the app's responsiveness and smoothness by using the main functionality and basic functionality
+1. Verify that the app does not consume excessive ram, storage, battery, and internet 
 
 
 **Uninstallation**
-* Verify app uninstallation without any error 
-* Verify the smooth uninstallation 
-* Verify app is not leaving any data after uninstallation
+1. Verify app uninstallation without any error 
+1. Verify the smooth uninstallation 
+1. Verify app is not leaving any data after uninstallation
 
 
 # Functional Testing:
@@ -200,19 +200,19 @@ Ensure the app performs well across different hardware configurations.
 Take any 3 devices and lets test and give our observation
 
 ## Description:
-* Verify Launch and Response time
-* Verify the time chimple takes for the app to launch on different devices.
-* Verify that the chimple responds quickly and doesn't feel sluggish on all screens
-* Verify the smoothness of scrolling lesson cards, 
-* Verify Navigating Home screen, Homework, Search, Subject 
-* Verify that there are no lags or jitters during scrolling and navigating from each screen
-* Verify the app performance when more apps are opened in the background and verify Chimple is running smooth 
-* Verify the response of chimple when we turn off the internet and turn on it
-* Verify when the internet is switched chimple is slugging or crashing or freezing
-* Verify the chimple performance when we bought back chimple from recent apps 
-* Verify the chimple performance when we bought back chimple from sleep 
-* Verify Chimple is taking advantage of high-end devices and running smoothly 
-* Verify that the chimple UI elements adapt correctly to different screen sizes and orientations in different Android's
+1. Verify Launch and Response time
+1. Verify the time chimple takes for the app to launch on different devices.
+1. Verify that the chimple responds quickly and doesn't feel sluggish on all screens
+1. Verify the smoothness of scrolling lesson cards, 
+1. Verify Navigating Home screen, Homework, Search, Subject 
+1. Verify that there are no lags or jitters during scrolling and navigating from each screen
+1. Verify the app performance when more apps are opened in the background and verify Chimple is running smooth 
+1. Verify the response of chimple when we turn off the internet and turn on it
+1. Verify when the internet is switched chimple is slugging or crashing or freezing
+1. Verify the chimple performance when we bought back chimple from recent apps 
+1. Verify the chimple performance when we bought back chimple from sleep 
+1. Verify Chimple is taking advantage of high-end devices and running smoothly 
+1. Verify that the chimple UI elements adapt correctly to different screen sizes and orientations in different Androids
 
 
 # App upgrade testing:
@@ -221,22 +221,22 @@ Ownership - Pramod
 
 ## Description:
 **Playstore Update**
-* Verify the new version Chimple update availability in the play store 
-* Verify the updated information such as release notes, Images, and latest version information are available in the play store
-* Verify Chimple is not crashing when it's updating 
-* Verify Chimple is openable once the update is completed
-* Verify Chimple is asking for Login authentication 
-* Verify the student profiles are present after updating 
-* Verify the data synch after updating from the play store 
-* Verify the basic functionalities of chimple after updating 
-* Verify all the updates are available to the user 
+1. Verify the new version Chimple update availability in the play store 
+1. Verify the updated information such as release notes, Images, and latest version information are available in the play store
+1. Verify Chimple is not crashing when it's updating 
+1. Verify Chimple is openable once the update is completed
+1. Verify Chimple is asking for Login authentication 
+1. Verify the student profiles are present after updating 
+1. Verify the data synch after updating from the play store 
+1. Verify the basic functionalities of chimple after updating 
+1. Verify all the updates are available to the user 
 
 **In-app update**
-* Verify in-app update screen should have a clear indication to notify the user
-* Verify chimple should not crash in the updating process
-* Verify the time taken to perform the in-app update on different devices 
-* Verify the new updates are available after updating 
-* Verify whether all the basic functionalities are working or not 
+1. Verify in-app update screen should have a clear indication to notify the user
+1. Verify Chimple should not crash in the updating process
+1. Verify the time taken to perform the in-app update on different devices 
+1. Verify the new updates are available after updating 
+1. Verify whether all the basic functionalities are working or not 
 
 
 # Automation testing:
