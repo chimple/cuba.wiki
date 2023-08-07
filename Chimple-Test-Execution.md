@@ -95,11 +95,11 @@
 | 2.  | Verify is there any repeated content in same lesson. |  |
 | 3.  | Verify that we are able to enter right answer. |  |
 | 4.  | Check whether all the lesson have correct Audio and Image. |  |
-| 5.  | Validate the emoji's after comlietion of every level in the lesson. |  |
-| 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. |  |
-| 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. |  |
-| 8.  | Check whether we able to like the lesson in the popup. |  |
-| 9.  | Varify the stars in all played lesson cards. |  |
+| 5.  | Validate the emoji's after comlietion of every level in the lesson. | Pass |
+| 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. | Pass |
+| 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. | Pass |
+| 8.  | Check whether we able to like the lesson in the popup. | Pass |
+| 9.  | Varify the stars in all played lesson cards. | Pass |
 
 # Connectivity Testing:
 ***
