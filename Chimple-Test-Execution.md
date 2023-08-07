@@ -15,7 +15,7 @@
 | 9. |Verify the error messages are meaningful and understandable when the app fails |              |
 
 **Compatibility**
-| No. | Desc |              |
+| No. | Desc |      Pass/Fail         |
 |------------------------|---------------|--------------|
 | 1. |verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1) |              |
 | 2. |Test the app installation in different language settings to verify the language support. |              |
@@ -27,7 +27,7 @@
 
 
 **Uninstallation**
-| No. | Desc |              |
+| No. | Desc |        Pass/Fail       |
 |------------------------|---------------|---------------|
 | 1. |Verify app uninstallation without any error |              |
 | 2. |Verify the smooth uninstallation |              |
@@ -37,7 +37,7 @@
 ***
 ## Description:
 
-| No. | Desc |              |
+| No. | Desc |      Pass/Fail         |
 |------------------------|---------------|-------------|
 | 1. | Parent language selection screen: |              |
 |    |- Test the functionality of language dropdown and next button. |              |
@@ -89,7 +89,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language. |  |  
 | 2.  | Verify is there any repeated content in same lesson. |  |
@@ -105,7 +105,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify the app connectivity in different wifi networks. |  |
 | 2.  | Verify the behaviour of app in good and poor wifi network. |  |
@@ -115,7 +115,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify we are able to access the home page when we are in offline |  |
 | 2.  | Verify that we are able to play the previosly played lesson in the home page   |
@@ -128,7 +128,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Test if the user is able to interact with the app when notifications are received. |  |
 | 2.  | Test if the user is able to interact with the app when user gets any calls.   |
@@ -142,7 +142,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify users can easily  able to login with phone number or using gmail. |  |
 | 2.  | Verify user should using the app ecofriendly.   |
@@ -157,7 +157,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 |1.  |  |  |
 |2.  |  |  |
@@ -170,7 +170,7 @@
 ***
 ## Description:
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify Launch and Response time |  |  
 | 2.  | Verify the time chimple takes for the app to launch on different devices. |  |
@@ -191,7 +191,7 @@
 ## Description:
 **Playstore Update**
 
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify the new version Chimple update availability in the play store |  |  
 | 2.  | Verify the updated information such as release notes, Images, and latest version information are available in the play store. |  |
@@ -204,7 +204,7 @@
 | 9.  | Verify all the updates are available to the user. |  |
 
 **In-app update**
-| No. | Desc |  |
+| No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
 | 1.  | Verify in-app update screen should have a clear indication to notify the user |  |  
 | 2.  | Verify Chimple should not crash in the updating process. |  |
