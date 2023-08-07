@@ -35,7 +35,7 @@ Check for installation and uninstallation without any issues
 1. Verify the error messages are meaningful and understandable when the app fails
 
 
-**Compatibility**
+**Compatibility:**
 1. verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1)
 1. Test the app installation in different language settings to verify the language support.
 1. Test the app behavior when it's running on low memory and lower android 
@@ -45,7 +45,7 @@ Check for installation and uninstallation without any issues
 1. Verify that the app does not consume excessive ram, storage, battery, and internet 
 
 
-**Uninstallation**
+**Uninstallation:**
 1. Verify app uninstallation without any error 
 1. Verify the smooth uninstallation 
 1. Verify app is not leaving any data after uninstallation
@@ -180,11 +180,11 @@ Check for accessibility features to support users with disabilities.
 1. verify users can easily  able to login with phone number or using gmail.
 2. verify user should using the app ecofriendly.
 3. check whether user can  enter the child name or child age easily.
-4. verify users can understand the most imorant features are there .
+4. verify users can understand the most imorant features are there.
 5. verify if users are able to create profile or editing profile easily.
-6. check user is able to play lessons .
+6. check user is able to play lessons.
 7. check if users are able to access parents features.
-8. verify users  is complete their task easily .
+8. verify users  is complete their task easily.
 
 # Data transfer testing to Firebase
 
@@ -203,7 +203,7 @@ Take any 3 devices and lets test and give our observation
 1. Verify Launch and Response time
 1. Verify the time chimple takes for the app to launch on different devices.
 1. Verify that the chimple responds quickly and doesn't feel sluggish on all screens
-1. Verify the smoothness of scrolling lesson cards, 
+1. Verify the smoothness of scrolling lesson cards 
 1. Verify Navigating Home screen, Homework, Search, Subject 
 1. Verify that there are no lags or jitters during scrolling and navigating from each screen
 1. Verify the app performance when more apps are opened in the background and verify Chimple is running smooth 
