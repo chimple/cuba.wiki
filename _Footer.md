@@ -1,3 +1,4 @@
+This is footer part. Add any data as page footer
 | No. | Desc |
 |------------------------|---------------|
 | 1. |Verify we should able to install Chimple on Android version 5.1 and above all |
