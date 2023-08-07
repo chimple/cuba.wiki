@@ -220,23 +220,24 @@ To ensure existing Chimple app can be upgraded to latest release app
 Ownership - Pramod
 
 ## Description:
-Playstore Update
-Verify the new version Chimple update availability in the play store 
-Verify the updated information such as release notes, Images, and latest version information are available in the play store
-Verify Chimple is not crashing when it's updating 
-Verify Chimple is openable once the update is completed
-Verify Chimple is asking for Login authentication 
-Verify the student profiles are present after updating 
-Verify the data synch after updating from the play store 
-Verify the basic functionalities of chimple after updating 
-Verify all the updates are available to the user 
+**Playstore Update**
+* Verify the new version Chimple update availability in the play store 
+* Verify the updated information such as release notes, Images, and latest version information are available in the play store
+* Verify Chimple is not crashing when it's updating 
+* Verify Chimple is openable once the update is completed
+* Verify Chimple is asking for Login authentication 
+* Verify the student profiles are present after updating 
+* Verify the data synch after updating from the play store 
+* Verify the basic functionalities of chimple after updating 
+* Verify all the updates are available to the user 
 
-In-app update 
-Verify in-app update screen should have a clear indication to notify the user
-Verify chimple should not crash in the updating process
-Verify the time taken to perform the in-app update on different devices 
-Verify the new updates are available after updating 
-Verify whether all the basic functionalities are working or not 
+**In-app update**
+* Verify in-app update screen should have a clear indication to notify the user
+* Verify chimple should not crash in the updating process
+* Verify the time taken to perform the in-app update on different devices 
+* Verify the new updates are available after updating 
+* Verify whether all the basic functionalities are working or not 
+
 
 # Automation testing:
 TBD
