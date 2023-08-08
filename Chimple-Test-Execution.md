@@ -2,36 +2,36 @@
 ***
 ## Description:
 **Installation Process Verification**
-| No. | Desc |  Pass/Fail            | Redmi note9|Samsung M32|Samsung G S8 / AV 7|
-|------------------------|---------------|-----------|--|--|--|
-| 1. |Verify we should able to install Chimple on Android version 5.1 and above all |              |Pass|Pass|Pass|
-| 2. |Verify installation from the play store and another source |              |Pass|Pass|Pass|
-| 3. |Verify the installation process starts without any errors or crashes in all different android devices |              |Pass|Pass|Pass|
-| 4. |Verify if any specific errors or permission is required for specific devices |              |Pass|Pass|Pass|
-| 5. |Verify what permissions are required to install in various devices' storage usage and internet usage, allow the notification |              |Pass|Pass|Pass|
-| 6. |Check for any specific Android requirements and verify if they are met during installation |              |Pass|Pass|Pass|
-| 7. |Verify once the installation is completed Chimple app icon and Name should come in the Android menu |              |Pass|Pass|Pass|
-| 8. |Verify the time taken to install in all different sizes of ram and Android devices(it should be a smooth installation) |              |Pass|Pass|Pass|
-| 9. |Verify the error messages are meaningful and understandable when the app fails |              |Pass|Pass|Pass|
+| No. | Desc |  Pass/Fail            | Redmi note9|Samsung M32|Samsung G S8 / AV 7|Vivo Y50 / AV 10|Oneplus 7 / AV 9|Samsung Galaxy A8 / AV 7.1|Huawei P30 /  AV 9.0|Oppo Reno 3 Pro / AV10.0|
+|------------------------|---------------|-----------|--|--|--|--|--|--|--|--|
+| 1. |Verify we should able to install Chimple on Android version 5.1 and above all |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 2. |Verify installation from the play store and another source |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 3. |Verify the installation process starts without any errors or crashes in all different android devices |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 4. |Verify if any specific errors or permission is required for specific devices |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 5. |Verify what permissions are required to install in various devices' storage usage and internet usage, allow the notification |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 6. |Check for any specific Android requirements and verify if they are met during installation |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 7. |Verify once the installation is completed Chimple app icon and Name should come in the Android menu |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 8. |Verify the time taken to install in all different sizes of ram and Android devices(it should be a smooth installation) |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 9. |Verify the error messages are meaningful and understandable when the app fails |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
 
 **Compatibility**
-| No. | Desc |      Pass/Fail         | Redmi Note9|Samsung M32|Samsung G S8/AV 7|
-|------------------------|---------------|--------------|---|--|--|
-| 1. |verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1) |              |Pass|Pass|Pass|
-| 2. |Test the app installation in different language settings to verify the language support. |              |NE|Pass|Pass|
-| 3. |Test the app behavior when it's running on low memory and lower android |              |Pass|Pass|Pass|
-| 4. |Verify the UI elements adjust and layout is properly coming in various Android devices and screen sizes |              |Pass|Pass|Pass|
-| 5. |Verify We should not change chimple language to mobile selected language |              |NE|Pass|Pass|
-| 6. |Evaluate the app's responsiveness and smoothness by using the main functionality and basic functionality |              |Pass|Pass|Pass|
-| 7. |Verify that the app does not consume excessive ram, storage, battery, and internet |              |Pass|Pass|Pass|
+| No. | Desc |  Pass/Fail            | Redmi note9|Samsung M32|Samsung G S8 / AV 7|Vivo Y50 / AV 10|Oneplus 7 / AV 9|Samsung Galaxy A8 / AV 7.1|Huawei P30 /  AV 9.0|Oppo Reno 3 Pro / AV10.0|
+|------------------------|---------------|-----------|--|--|--|--|--|--|--|--|
+| 1. |verify chimple is running smoothly without any errors or crashes in all Android devices (above Android 5.1) |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 2. |Test the app installation in different language settings to verify the language support. |              |NE|Pass|Pass|NE|Pass|Pass|NE|NE|
+| 3. |Test the app behavior when it's running on low memory and lower android |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 4. |Verify the UI elements adjust and layout is properly coming in various Android devices and screen sizes |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 5. |Verify We should not change chimple language to mobile selected language |              |NE|Pass|Pass|NE|Pass|Pass|NE|NE|
+| 6. |Evaluate the app's responsiveness and smoothness by using the main functionality and basic functionality |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
+| 7. |Verify that the app does not consume excessive ram, storage, battery, and internet |              |Pass|Pass|Pass|Pass|Pass|Pass|Pass|Pass|
 
 
 **Uninstallation**
-| No. | Desc |        Pass/Fail       |Redmi note9|Samsung M32|Samsung G S8/AV 7|
-|------------------------|---------------|---------------|--|--|--|
-| 1. |Verify app uninstallation without any error |              |Pass|Failed|Failed|
-| 2. |Verify the smooth uninstallation |              |Pass| |
-| 3. |Verify app is not leaving any data after uninstallation |              |Pass| |
+| No. | Desc |        Pass/Fail       |Redmi note9|Samsung M32|Samsung G S8/AV 7|Vivo Y50 / AV 10|Oneplus 7 / AV 9|Samsung Galaxy A8 / AV 7.1|Huawei P30 /  AV 9.0|Oppo Reno 3 Pro / AV10.0|
+|------------------------|---------------|---------------|--|--|--|--|--|--|--|--|
+| 1. |Verify app uninstallation without any error |              |Pass|Failed|Failed|Pass|Failed|Failed|Failed|Pass|
+| 2. |Verify the smooth uninstallation |              |Pass|NT | NT | Pass |NT|NT|NT|Pass|
+| 3. |Verify app is not leaving any data after uninstallation |              |Pass|NT | NT |Pass|NT|NT|NT|Pass|
 
 # Functional Testing:
 ***
