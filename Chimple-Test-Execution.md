@@ -39,11 +39,11 @@
 
 | No. | Desc |      Pass/Fail         |Samsung Galaxy S8/AV 7|
 |------------------------|---------------|-------------|------|
-| 1. | Parent language selection screen: |              |
-|    |- Test the functionality of language dropdown and next button. |              |
+| 1. | Parent language selection screen: |              |  |
+|    |- Test the functionality of language dropdown and next button. |              | Pass |
 | 2. |Login screen: |              |
-|    |- Test functionality of Phone number login and Gmail login. |              |
-|    |- Check the phone number text field, Send OTP button and Gmail login button. |              |
+|    |- Test functionality of Phone number login and Gmail login. |              | Pass |
+|    |- Check the phone number text field, Send OTP button and Gmail login button. |              | Pass |
 | 3. |Verify if the user is able to select between Parent or Teacher mode. |              |
 | 4. |Create new Profile flow: |              |
 |    |- Test the functionality of Child name text field |              |
