@@ -44,46 +44,46 @@
 | 2. |Login screen: |              |
 |    |- Test functionality of Phone number login and Gmail login. |              | Pass |
 |    |- Check the phone number text field, Send OTP button and Gmail login button. |              | Pass |
-| 3. |Verify if the user is able to select between Parent or Teacher mode. |              |
+| 3. |Verify if the user is able to select between Parent or Teacher mode. |              |Pass|
 | 4. |Create new Profile flow: |              |
-|    |- Test the functionality of Child name text field |              |
-|    |- Test the functionality of Age and Gender buttons. |              |
-|    |- Test the functionality of selecting "Avatar" for the child. |              |
-|    |- Test the functionality of Grade, Board, and Medium of Instruction Dropdowns. |              |
-|    |- Check the functionality of Back button in every screen. |              |
+|    |- Test the functionality of Child name text field |              |Pass|
+|    |- Test the functionality of Age and Gender buttons. |              |Pass|
+|    |- Test the functionality of selecting "Avatar" for the child. |              |Pass|
+|    |- Test the functionality of Grade, Board, and Medium of Instruction Dropdowns. |              |Pass|
+|    |- Check the functionality of Back button in every screen. |              |Pass|
 | 5. |Profile selection screen: |  |
-|    |- Verify if all the profiles are displaying in the screen. |  |
-|    |- Check the functionality of Profile buttons, Create new profile button and Parent button.|  |
+|    |- Verify if all the profiles are displaying in the screen. |  |Pass|
+|    |- Check the functionality of Profile buttons, Create new profile button and Parent button.|  |Pass|
 | 6. | Home screen: |  |
-|    |- Verify all the UI elements Subjects button, Homework button, Search button, "For you" tab, "Liked" tab, "Played" tab. |  |
-|    |- Test the functionality if Profile button. |  |
-|    |- Check if the lesson cards are Playable under different tabs. |  |
-|    |- Check if user is able scroll the lesson cards horizontally. |  | 
+|    |- Verify all the UI elements Subjects button, Homework button, Search button, "For you" tab, "Liked" tab, "Played" tab. |  |Pass|
+|    |- Test the functionality if Profile button. |  |Pass|
+|    |- Check if the lesson cards are Playable under different tabs. |  |Pass|
+|    |- Check if user is able scroll the lesson cards horizontally. |  | Pass|
 | 7. | Subjects screen: |  |
-|    |- Check if all the subjects are displayed on this screen. |  |
-|    |- Check the functionality of all the subject buttons. |  |
-|    |- Check the functionality of the chapter buttons, Grade dropdown, back button and lesson cards. |  |
-|    |- Check if the chapters and lessons are scrollable.|  |
+|    |- Check if all the subjects are displayed on this screen. |  |Pass|
+|    |- Check the functionality of all the subject buttons. |  |Pass|
+|    |- Check the functionality of the chapter buttons, Grade dropdown, back button and lesson cards. |  |Pass|
+|    |- Check if the chapters and lessons are scrollable.|  |Pass|
 | 8. | Home work screen: |  |
-|    |- Check the functionality of class code text field and "Okay" button. |  |
-|    |- Verify when user enters class code pop-up should be displayed which contains school details.|  |
-|    |- Check the functionality of the UI elements of the pop-up. |  |
+|    |- Check the functionality of class code text field and "Okay" button. |  |Pass|
+|    |- Verify when user enters class code pop-up should be displayed which contains school details.|  |Pass|
+|    |- Check the functionality of the UI elements of the pop-up. |  |Pass|
 | 9. | Search screen: |  |
-|    |- Verify the search bar functionality. |  |
-|    |- Test the horizontal scrolling of lessons. |  |
+|    |- Verify the search bar functionality. |  |Pass|
+|    |- Test the horizontal scrolling of lessons. |  |Pass|
 | 10.| Leader board screen: |  |
-|    |- Test if all the data of the child is displaying in the screen. |  |
-|    |- Test all the UI elements of the leader board. |  |
-|    |- Test the Duration filter dropdown. |  |
-|    |- Check the functionality of sign-out button. |  |
+|    |- Test if all the data of the child is displaying in the screen. |  |Pass|
+|    |- Test all the UI elements of the leader board. |  |Pass|
+|    |- Test the Duration filter dropdown. |  |Pass|
+|    |- Check the functionality of sign-out button. |  |Pass|
 | 11.| Parent screen: |  |
-|    |- Verify if the user is able unlock the parent lock. |  |  
-|    |- Test the functionality of Profile tab, Setting tab, Help tab and FAQ tab. |  |
-|    |- In profile tab check the functionality of add profile, delete profile and edit profile. |  |
-|    |- In profile tab check the functionality of Progress report button.|  |
-|    |- In setting tab test the "Delete parent account" and "sign-out from parent account" Features. |  |
-|    |- In setting tab test the functionality of Sound and audio toggle button and the language dropdown. |  |
-|    |- Verify the links present in Help tab and FAQ tab. |  |
+|    |- Verify if the user is able unlock the parent lock. |  |Pass|  
+|    |- Test the functionality of Profile tab, Setting tab, Help tab and FAQ tab. |  |Pass|
+|    |- In profile tab check the functionality of add profile, delete profile and edit profile. |  |Pass|
+|    |- In profile tab check the functionality of Progress report button.|  |Pass|
+|    |- In setting tab test the "Delete parent account" and "sign-out from parent account" Features. |  |Pass|
+|    |- In setting tab test the functionality of Sound and audio toggle button and the language dropdown. |  |Pass|
+|    |- Verify the links present in Help tab and FAQ tab. |  |Pass|
 
 # Curriculum Testing:
 ***
