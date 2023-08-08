@@ -37,7 +37,7 @@
 ***
 ## Description:
 
-| No. | Desc |      Pass/Fail         |
+| No. | Desc |      Pass/Fail         |Samsung Galaxy S8/AV 7|
 |------------------------|---------------|-------------|
 | 1. | Parent language selection screen: |              |
 |    |- Test the functionality of language dropdown and next button. |              |
