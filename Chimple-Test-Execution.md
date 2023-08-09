@@ -91,10 +91,10 @@
 
 | No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
-| 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language. |  |  
-| 2.  | Verify is there any repeated content in same lesson. |  |
-| 3.  | Verify that we are able to enter right answer. |  |
-| 4.  | Check whether all the lesson have correct Audio and Image. |  |
+| 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language. | Pass |  
+| 2.  | Verify is there any repeated content in same lesson. | Fail |
+| 3.  | Verify that we are able to enter right answer. | Fail |
+| 4.  | Check whether all the lesson have correct Audio and Image. | Fail |
 | 5.  | Validate the emoji's after comlietion of every level in the lesson. | Pass |
 | 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. | Pass |
 | 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. | Pass |
@@ -107,7 +107,7 @@
 
 | No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
-| 1.  | Verify the app connectivity in different wifi networks. |  |
+| 1.  | Verify the app connectivity in different wifi networks. | Pass |
 | 2.  | Verify the behaviour of app in good and poor wifi network. |  |
 | 3.  | Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network. |  |
 
