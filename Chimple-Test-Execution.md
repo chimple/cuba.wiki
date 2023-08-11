@@ -89,12 +89,12 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail  |Redmi 9|Samsung M32|one plus 7|Samsung galaxy S23|oppo A96|
+| No. | Desc | Pass/Fail  |Redmi note 9|Samsung M32|one plus 7|Samsung galaxy S23|oppo A96|
 |-----|----|--|--|--|--|--|--|
 | 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language.| |Getting Hang |Getting Hang  |Pass|Getting hang|Pass|
 | 2.  | Verify is there any repeated content in same lesson. |  |  |  | Pass |  |Pass|
 | 3.  | Verify that we are able to enter right answer. |  |  |  | Pass |  |Pass|
-| 4.  | Check whether all the lesson have correct Audio and Image. |  |  |  | Fail |  |Pass|
+| 4.  | Check whether all the lesson have correct Audio and Image. |  | Fail |  | Fail |  |Pass|
 | 5.  | Validate the emoji's after comlietion of every level in the lesson. |  |  |  | Pass |  |Pass|
 | 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. |  |  |  | Pass |  |Pass|
 | 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. |  |  |  | Pass |  |Pass|
