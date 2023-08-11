@@ -89,17 +89,17 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail  |Redmi note 9|Samsung M32|one plus 7|Samsung galaxy S23|oppo A96|
-|-----|----|--|--|--|--|--|--|
-| 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language.| |Getting Hang |Getting Hang  |Pass|Getting hang|Pass|
-| 2.  | Verify is there any repeated content in same lesson. |  |  |  | Pass |  |Pass|
-| 3.  | Verify that we are able to enter right answer. |  |  |  | Pass |  |Pass|
-| 4.  | Check whether all the lesson have correct Audio and Image. |  | Fail |  | Fail |  |Pass|
-| 5.  | Validate the emoji's after comlietion of every level in the lesson. |  |  |  | Pass |  |Pass|
-| 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. |  |  |  | Pass |  |Pass|
-| 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. |  |  |  | Pass |  |Pass|
-| 8.  | Check whether we able to like the lesson in the popup. |  |  |  | Pass |  |Pass|
-| 9.  | Varify the stars in all played lesson cards. |  |  |  | Pass |  |Pass|
+| No. | Desc | Pass/Fail  |Redmi note 9|Samsung M32|one plus 7|Samsung galaxy S23|oppo A96| Real me 8|
+|-----|----|--|--|--|--|--|--|--|
+| 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language.| |Getting Hang |Getting Hang  |Pass|Getting hang|Pass|Pass|
+| 2.  | Verify is there any repeated content in same lesson. |  |  |  | Pass |  |Pass|Pass|
+| 3.  | Verify that we are able to enter right answer. |  |  |  | Pass |  |Pass|Pass|
+| 4.  | Check whether all the lesson have correct Audio and Image. |  | Fail |  | Fail |  |Pass|Pass|
+| 5.  | Validate the emoji's after comlietion of every level in the lesson. |  |  |  | Pass |  |Pass|Pass|
+| 6.  | Verify the 'Rank', 'Score', 'Count of lesson' and 'Time Spent' should be replicated in LeaderBoard. |  |  |  | Pass |  |Pass|Pass|
+| 7.  | Check whether the popup is displaying after completion of every lesson with 'Lesson Name' and 'stars'. |  |  |  | Pass |  |Pass|Pass|
+| 8.  | Check whether we able to like the lesson in the popup. |  |  |  | Pass |  |Pass|Pass|
+| 9.  | Varify the stars in all played lesson cards. |  |  |  | Pass |  |Pass|Pass|
 
 # Connectivity Testing:
 ***
@@ -107,7 +107,7 @@
 
 | No. | Desc | Pass/Fail  |
 |------------------------|---------------|--|
-| 1.  | Verify the app connectivity in different wifi networks. | Pass |
+| 1.  | Verify the app connectivity in different wifi networks. |  |
 | 2.  | Verify the behaviour of app in good and poor wifi network. |  |
 | 3.  | Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network. |  |
 
