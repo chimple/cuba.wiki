@@ -89,7 +89,7 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail  |Redmi note 9|Samsung M32|one plus 7|Samsung galaxy S23|oppo A96| Real me 8|
+| No. | Desc | Pass/Fail  |Redmi note 9|Samsung M32|one plus 7|Samsung galaxy S23|oppo A96| Realme 8|
 |-----|----|--|--|--|--|--|--|--|
 | 1.  | Verify whether we are able to Play all the subject with proper chapter name, lesson name in selected language.| |Getting Hang |Getting Hang  |Pass|Getting hang|Pass|Pass|
 | 2.  | Verify is there any repeated content in same lesson. |  |  |  | Pass |  |Pass|Pass|
