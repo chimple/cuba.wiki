@@ -105,11 +105,11 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail  |Vivo Y21|Samsung Galaxy S23|
-|------------------------|---------------|--|--|--|
-| 1.  | Verify the app connectivity in different wifi networks. |  |Pass|Pass|
-| 2.  | Verify the behaviour of app in good and poor wifi network. |  |Fail|Fail|
-| 3.  | Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network. |  |Fail|Fail|
+| No. | Desc | Pass/Fail  |Vivo Y21|Samsung Galaxy S23|Realme 8|
+|------------------------|---------------|--|--|--|--|
+| 1.  | Verify the app connectivity in different wifi networks. |  |Pass|Pass|Pass|
+| 2.  | Verify the behaviour of app in good and poor wifi network. |  |Fail|Fail|fail|
+| 3.  | Verify the app behavior when we lost the connection and Reconnected with same or different Wifi network. |  |Fail|Fail|Fail|
 
 # Offline Functionality Testing:
 ***
