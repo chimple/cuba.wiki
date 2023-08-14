@@ -116,7 +116,7 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail| Samsung Galaxy M32| Samsung Galaxy A11| One plus7T| Oppo Reno3pro|VivoY50|HauweiP30|
+| No. | Desc | Pass/Fail| 
 |------------------------|---------------|--|---|--|-|---|---|---|---|
 | 1.  | Verify we are able to access the home page when we are in offline |  |
 | 2.  | Verify that we are able to play the previosly played lesson in the home page   |
@@ -129,7 +129,7 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail| Samsung Galaxy M32|
+| No. | Desc | Pass/Fail|
 |------------------------|---------------|--|
 | 1.  | Test if the user is able to interact with the app when notifications are received. |  |
 | 2.  | Test if the user is able to interact with the app when user gets any calls.   |
