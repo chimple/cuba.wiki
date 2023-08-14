@@ -143,16 +143,16 @@
 ***
 ## Description:
 
-| No. | Desc | Pass | Samsung Galaxy M32|Samsung Galaxy A11|vivo Y50| Oppo Reno3pro| Oneplus 7T| Hauwei P30|
-|------------------------|---------------|--|--|--|--|--|--|--|--|
-| 1.  | Verify users can easily  able to login with phone number or using gmail. |  |Pass|Pass|Pass|Pass|Pass|Pass|
-| 2.  | Verify user should using the app ecofriendly.   | | Pass|Pass|pass|Pass|Pass|Pass|Pass|
-| 3.  | check whether user can  enter the child name or child age easily. |  |Pass|Pass|Pass|Pass|Pass|Pass|
-| 4.  | Verify users can understand the most imorant features are there. |  | Pass|Pass|Pass|Pass|Pass|Pass
+| No. | Desc | Pass |
+|------------------------|---------------|--|
+| 1.  | Verify users can easily  able to login with phone number or using gmail. |  |
+| 2.  | Verify user should using the app ecofriendly.   | |
+| 3.  | check whether user can  enter the child name or child age easily. |  |
+| 4.  | Verify users can understand the most imorant features are there. |  |
 | 5.  | Verify if users are able to create profile or editing profile easily. |  |
-| 6.  | Check user is able to play lessons. |  | Pass|Pass|Pass|Pass|Pass|Pass|
-| 7.  | Check if users are able to access parents features. |  | Pass|Pass|Pass|Pass|Pass|Pass|
-| 8.  | Verify users  is complete their task easily. |  | Pass|Pass|Pass|Pass|Pass|Pass|
+| 6.  | Check user is able to play lessons. |  | 
+| 7.  | Check if users are able to access parents features. |  | 
+| 8.  | Verify users  is complete their task easily. |  |
 
 # Data transfer testing to Firebase:
 ***
