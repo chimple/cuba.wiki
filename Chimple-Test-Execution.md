@@ -173,21 +173,21 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail  |
-|------------------------|---------------|--|
-| 1.  | Verify Launch and Response time |  |  
-| 2.  | Verify the time chimple takes for the app to launch on different devices. |  |
-| 3.  | Verify that the chimple responds quickly and doesn't feel sluggish on all screens. |  |
-| 4.  | Verify the smoothness of scrolling lesson cards . |  |
-| 5.  | Verify Navigating Home screen, Homework, Search, Subject. |  |
-| 6.  | Verify that there are no lags or jitters during scrolling and navigating from each screen |  |
-| 7.  | Verify the app performance when more apps are opened in the background and verify Chimple is running smooth. |  |
-| 8.  | Verify the response of chimple when we turn off the internet and turn on it |  |
-| 9.  | Verify when the internet is switched chimple is slugging or crashing or freezing. |  |
-| 10. | Verify the chimple performance when we bought back chimple from recent apps |  |
-| 11. | Verify the chimple performance when we bought back chimple from sleep. |  |
-| 12. | Verify Chimple is taking advantage of high-end devices and running smoothly |  |
-| 13. | Verify that the chimple UI elements adapt correctly to different screen sizes and orientations in different Androids. |  |
+| No. | Desc | Pass/Fail  |Samsung G A8|Redmi Note 8|Oppo reno 3pro|Real me 8|Samsung s23|
+|------------------------|---------------|--|--|--|--|--|--|
+| 1.  | Verify Launch and Response time |  |  Pass|Pass|Pass|Pass|Pass|
+| 2.  | Verify the time chimple takes for the app to launch on different devices. |  | Pass|Pass|Pass|Pass|Pass|
+| 3.  | Verify that the chimple responds quickly and doesn't feel sluggish on all screens. |  | Pass|Pass|Pass|Pass|Pass|
+| 4.  | Verify the smoothness of scrolling lesson cards . |  | Pass|Pass|Pass|Pass|Pass|
+| 5.  | Verify Navigating Home screen, Homework, Search, Subject. |  | Pass|Pass|Pass|Pass|Pass|
+| 6.  | Verify that there are no lags or jitters during scrolling and navigating from each screen |  | Failed|Pass|Pass|Pass|Pass|
+| 7.  | Verify the app performance when more apps are opened in the background and verify Chimple is running smooth. |  | Pass|Pass|Pass|Failed|Pass|
+| 8.  | Verify the response of chimple when we turn off the internet and turn on it |  | NE|NE|NE|NE|Pass|
+| 9.  | Verify when the internet is switched chimple is slugging or crashing or freezing. |  | NE|NE|NE|NE|Pass|
+| 10. | Verify the chimple performance when we bought back chimple from recent apps |  | Pass|Pass|Pass|Failed|Pass|
+| 11. | Verify the chimple performance when we bought back chimple from sleep. |  | Pass|Pass|Pass|Pass|Pass|
+| 12. | Verify Chimple is taking advantage of high-end devices and running smoothly |  | Failed|Pass|Pass|Pass|Pass|
+| 13. | Verify that the chimple UI elements adapt correctly to different screen sizes and orientations in different Androids. |  | Failed|Pass|Pass|Pass|Pass|
 
 # App upgrade testing:
 ***
