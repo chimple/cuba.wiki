@@ -37,8 +37,8 @@
 ***
 ## Description:
 
-| No. | Desc |      Pass/Fail         |Samsung Galaxy S8/AV 7|
-|------------------------|---------------|-------------|------|
+| No. | Desc |      Pass/Fail         |Samsung Galaxy S8/AV 7| Redmi note 8/ AV 9|
+|------------------------|---------------|-------------|------|----|
 | 1. | Parent language selection screen: |              |  |
 |    |- Test the functionality of language dropdown and next button. |              | Pass |
 | 2. |Login screen: |              |
