@@ -117,7 +117,7 @@
 ## Description:
 
 | No. | Desc | Pass/Fail| 
-|------------------------|---------------|--|---
+|------------------------|---------------|--|
 | 1.  | Verify we are able to access the home page when we are in offline |  |
 | 2.  | Verify that we are able to play the previosly played lesson in the home page   |
 | 3.  | Check whether able to like the lesson in offline |  |
