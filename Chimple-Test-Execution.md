@@ -82,7 +82,8 @@
 |    |- In profile tab check the functionality of add profile, delete profile and edit profile. |  |Pass|
 |    |- In profile tab check the functionality of Progress report button.|  |Pass|
 |    |- In setting tab test the "Delete parent account" and "sign-out from parent account" Features. |  |Pass|
-|    |- In setting tab test the functionality of Sound and audio toggle button and the language dropdown. |  |Pass|
+|    |- In setting tab test the functionality of Sound and audio toggle button| |Fail| 
+|    |- In setting tab test the language dropdown functionality. |  |Pass|
 |    |- Verify the links present in Help tab and FAQ tab. |  |Pass|
 
 # Curriculum Testing:
