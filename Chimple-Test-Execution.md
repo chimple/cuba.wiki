@@ -39,9 +39,9 @@
 
 | No. | Desc |      Pass/Fail         |Samsung Galaxy S8/AV 7| Redmi note 8/ AV 9|
 |------------------------|---------------|-------------|------|----|
-| 1. | Parent language selection screen: |              |  |
-|    |- Test the functionality of language dropdown and next button. |              | Pass |
-| 2. |Login screen: |              |
+| 1. | Parent language selection screen: |              |  |  |
+|    |- Test the functionality of language dropdown and next button. |              | Pass | Pass |
+| 2. |Login screen: |              | |
 |    |- Test functionality of Phone number login and Gmail login. |              | Pass |
 |    |- Check the phone number text field, Send OTP button and Gmail login button. |              | Pass |
 | 3. |Verify if the user is able to select between Parent or Teacher mode. |              |Pass|
