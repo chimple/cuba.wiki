@@ -160,9 +160,44 @@
 ***
 ## Description:
 
-| No. | Desc | Pass/Fail  |
-|------------------------|---------------|--|
-|1.  |  |  |
+| No. | Desc |Action|Event|Parameters|Samsung s23|
+|------------------------|---------------|--|--|--|--|
+|1.  | Verify the User_profile event and parameters | create|user_profile|user_id
+|||||user_type|
+|||||user_name|
+|||||user_gender|
+|||||user_age|
+|||||phone_number|
+|||||firebase_user_id|
+|||||parent_username|
+|||||parent_id|
+|||||Firebase_default_details|
+|||||User_default_details|
+|||||action_type|
+|||Upadate|user_profile|user_id|
+|||||user_type|
+|||||user_name|
+|||||user_gender|
+|||||user_age|
+|||||phone_number|
+|||||firebase_user_id|
+|||||parent_username|
+|||||parent_id|
+|||||Firebase_default_details|
+|||||User_default_details|
+|||||action_type|
+|||delete|user_profile|user_id|
+|||||user_type|
+|||||user_name|
+|||||user_gender|
+|||||user_age|
+|||||phone_number|
+|||||firebase_user_id|
+|||||parent_username|
+|||||parent_id|
+|||||Firebase_default_details|
+|||||User_default_details|
+|||||action_type|
 |2.  |  |  |
 |3.  |  |  |
 |4.  |  |  |
