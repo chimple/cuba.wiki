@@ -198,9 +198,73 @@
 |||||Firebase_default_details|
 |||||User_default_details|
 |||||action_type|
-|2.  |  |  |
-|3.  |  |  |
-|4.  |  |  |
+|2.  | Verify the Lesson_end event and parameters  |Play and complete the lesson|lesson_end|user_id|
+|||||ml_partner_id|
+|||||ml_class_id|
+|||||ml_student_id|
+|||||assignment_id|
+|||||course_id|
+|||||chapter_id|
+|||||lesson_id|
+|||||lesson_type|
+|||||course_name|
+|||||chapter_name|
+|||||lesson_name|
+|||||time_spent|
+|||||score|
+|||||attempts|
+|||||firebase_screen_id|
+|||||firebase_screen_name|
+|||||lesson_session_id|
+|||||ga_session_id|
+|||||device_id|
+|||||total_games|
+|||||total_moves|
+|||||correct_moves|
+|||||wrong_moves|
+|||||game_completed|
+|||||quiz_completed|
+|||||User Information|
+|||||game_time_spent|
+|||||quiz_time_spent|
+|||||game_score|
+|||||quiz_score|
+|3.  | Verify the Lesson_incomplete event and parameters|exit in middle of the lesson|lesson_incomplete||||||user_id|
+|||||ml_partner_id|
+|||||ml_class_id|
+|||||ml_student_id|
+|||||assignment_id|
+|||||course_id|
+|||||chapter_id|
+|||||lesson_id|
+|||||lesson_type|
+|||||course_name|
+|||||chapter_name|
+|||||lesson_name|
+|||||time_spent|
+|||||page_location|
+|||||page_title|
+|||||lesson_ession_id|
+|||||ga_session_id|
+|||||device_id|
+|||||left_game_no|
+|||||left_game_name|
+|||||total_games|
+|||||total_moves|
+|||||correct_moves|
+|||||wrong_moves|
+|||||game_completed|
+|||||quiz_completed|
+|||||User Information|
+|||||time_spent|
+|4.  | Verify the User_engagemnent event and parameters|Use the app and exit from the app after 10min|user_engagement|user_id|
+|||||user_type|
+|||||engagement_time_msec|
+|||||screen_name|
+|||||screen_location|
+|||||page_referrer|
+|||||Firebase_default_details|
+|||||User_default_details|
 |5.  |  |  |
 |6.  |  |  |
 
