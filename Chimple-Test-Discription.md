@@ -115,14 +115,14 @@
 ***
 ## Description:
 
-| No. | Desc | Status |Lenovo tab| REDMI NOTE 8 PRO|LENOVO K6 NOTE|REALME 12 VERSION|VIVO U20 VERSION|SAMSUNG M30 ANDRIOD 10 VERSION|
-|----|-----|---|---|---|---|---|---|---|
-| 1.  | Verify we are able to access the home page when we are in offline |  |PASS|PASS|PASS|PASS|PASS|PASS|
-| 2.  | Verify that we are able to play the previosly played lesson in the home page   | |FAIL|FAIL|FAIL|FAIL| FAIL|FAIL|
-| 3.  | Check whether able to like the lesson in offline |  | FAIL| FAIL| FAIL|FAIL| FAIL|FAIL|
-| 4.  | Check whether can we play new lesson which is not played previosly |  | FAIL| FAIL|FAIL|FAIL|FAIL|FAIL|
-| 5.  | Check whether user can access leader board |  | PASS| PASS| PASS|PASS|PASS|PASS|
-| 6.  | Validate whether scores are adding in leader board |  | FAIL| FAIL|FAIL|FAIL|FAIL|FAIL|
+| No. | Desc | Status |
+|----|-----|---|
+| 1.  | Verify we are able to access the home page when we are in offline |  |
+| 2.  | Verify that we are able to play the previosly played lesson in the home page   | |
+| 3.  | Check whether able to like the lesson in offline |  | 
+| 4.  | Check whether can we play new lesson which is not played previosly |  | 
+| 5.  | Check whether user can access leader board |  | 
+| 6.  | Validate whether scores are adding in leader board |  | 
 
 # Interrupt Testing:
 ***
