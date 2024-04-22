@@ -1,8 +1,10 @@
-# Application: Cuba
-# Version: 4.0.0
-# Release date: 19 April 2024
+**Application**: Cuba 
 
-# Features that went Live as part of this release:
+**Version**: 4.0.0
+
+**Release date**: 19 April 2024
+
+**Features that went Live as part of this release**:
 
 1. Hot update
 2. Live Quiz
