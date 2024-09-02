@@ -39,3 +39,14 @@
 5. New Rewards: Discover new badges and stickers to celebrate your achievements!
 6. Optimized Gameplay: Removed hardcoded course values from the APK for a more streamlined experience.
 7. Bug Fixes & Performance Improvements: We've squashed some bugs and made performance optimizations for a smoother gameplay experience
+
+
+**Application**: Malta
+
+**Version**: 29 (2.0.29)
+
+**Release date**: 30 August 2024
+
+**Features that went Live as part of this release**:
+
+1. Added UP Subjects in the teacher app
