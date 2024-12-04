@@ -5,18 +5,18 @@
 
 **Features that went Live as part of this release**:
 
-1.Multiple times main menu displayed bug
-2.Changes in WhatsApp report when student not done the Homework
-3.Automatic course selection when changing the school
-4.Same lesson repeating in loop issue
-5.WhatsApp chatbot to generate multiple individual reports
-6.Main menu repeating after generating class wise report
-7.Displaying wrong chapter name in chatbot
-8.Whatsapp report - change logic to reflect the latest subjects played
-9.Issue where Course options were coming after main menu
+1.  Multiple times main menu displayed bug
+2.  Changes in WhatsApp report when student not done the Homework
+3.  Automatic course selection when changing the school
+4.  Same lesson repeating in loop issue
+5.  WhatsApp chatbot to generate multiple individual reports
+6.  Main menu repeating after generating class wise report
+7.  Displaying wrong chapter name in chatbot
+8.  WhatsApp report - change logic to reflect the latest subjects played
+9.  Issue where Course options were coming after main menu
 10. Added all reports under one option
-11.No response from chatbot after selecting more options
-12.Provision to check individual reports
+11. No response from chatbot after selecting more options
+12. Provision to check individual reports
 13. Added top star performers report
 14. Fixed the issue where the user used to get in a loop and was unable to use the chatbot 
 
