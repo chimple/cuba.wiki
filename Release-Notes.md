@@ -76,5 +76,18 @@
 10. Ghosting Implementation
 
 
+***
 
 
+**Application**: Cuba 
+
+**Release date**: March 2025
+
+**Features that went Live as part of this release**:
+
+1. Removed SMS reading permission for enhanced privacy.
+2. Fixed all notification-related issues for a smoother experience.
+3. Introduced in-app notifications for Live Quiz updates.
+4. Added a new pop-up for Live Quiz alerts.
+5. Assignments now update instantly without requiring a refresh.
+6. Improved UI and resolved various bugs for better performance.
