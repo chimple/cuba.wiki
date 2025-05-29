@@ -91,3 +91,16 @@
 4. Added a new pop-up for Live Quiz alerts.
 5. Assignments now update instantly without requiring a refresh.
 6. Improved UI and resolved various bugs for better performance.
+
+
+***
+
+**Application**: Supabase - Kids app and the Teachers app
+
+**Version**: 7.0.1
+
+**Release date**: 28 May 2024
+
+**Features that went Live as part of this release**:
+
+1. 
