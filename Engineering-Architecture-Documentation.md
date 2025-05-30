@@ -9,3 +9,4 @@
 - Docs about Storybook
 - Cuba server Side docs including database schema, rps function, edge functions, auth polices 
 - Cuba github actions including website and app building and deploying
+- Docs about the analytics
