@@ -8,7 +8,7 @@ Stores announcements to be sent to users.
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `title` | `text` | The title of the announcement. |
 | `message` | `text` | The main content of the announcement. |
-| `type` | `text` | Type of announcement (e.g., 'info', 'alert'). |
+| `type` | `text` | Type of announcement (e.g., 'assignment', 'liveQuiz'). |
 | `image_url` | `text` | URL for an associated image. |
 | `custom_icon`| `text` | Custom icon identifier. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()`. The timestamp when the announcement was created. |
@@ -710,7 +710,7 @@ Stores announcements to be sent to users.
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
 - **title** — `text` — The title of the announcement.
 - **message** — `text` — The main content of the announcement.
-- **type** — `text` — Type of announcement (e.g., 'info', 'alert').
+- **type** — `text` — Type of announcement (e.g., 'assignment', 'liveQuiz')..
 - **image_url** — `text` — URL for an associated image.
 - **custom_icon** — `text` — Custom icon identifier.
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
