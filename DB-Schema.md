@@ -701,11 +701,10 @@ Junction table tracking which stickers a user has collected.
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 </details>
 
-<details>
-<summary><h1>Database Tables Explained</h1></summary><br>
 
-<details>
-<summary><h2><strong>public.announcement</strong></h2></summary>
+# Database Tables Explained
+
+## public.announcement
 
 Stores announcements to be sent to users.
 
@@ -719,17 +718,16 @@ Stores announcements to be sent to users.
 - **send_at** — `timestamp with time zone` — The scheduled time to send.
 - **target_ids** — `ARRAY` — Array of user IDs or target groups.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.assignment</strong></h2></summary>
+## public.assignment
 
 Stores assignments given to students, linking lessons to classes or individuals.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **created_by** — `uuid` — FK → `public.user(id)` (teacher who created it)
+- **created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) (teacher who created it)
 - **starts_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **ends_at** — `timestamp with time zone` — Due date.
 - **is_class_wise** — `boolean` — NOT NULL, Default: `false` — True if for entire class.
@@ -746,12 +744,12 @@ Stores assignments given to students, linking lessons to classes or individuals.
 - **firebase_id** — `text` — Firebase ID if applicable.
 - **is_firebase** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.assignment_cart</strong></h2></summary>
+
+##    public.assignment_cart
 
 A temporary holding area for a user’s selected lessons before they’re formally assigned.
 
@@ -762,12 +760,12 @@ A temporary holding area for a user’s selected lessons before they’re formal
 - **updated_at** — `timestamp without time zone` — Default: `now()`
 - **is_firebase** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.assignment_user</strong></h2></summary>
+
+##    public.assignment_user
 
 Links assignments to individual students.
 
@@ -779,12 +777,12 @@ Links assignments to individual students.
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.auto_chatbot</strong></h2></summary>
+
+##    public.auto_chatbot
 
 Stores automated chatbot task data for schools.
 
@@ -795,12 +793,12 @@ Stores automated chatbot task data for schools.
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.badge</strong></h2></summary>
+
+##    public.badge
 
 Stores information about achievable badges for gamification.
 
@@ -812,12 +810,12 @@ Stores information about achievable badges for gamification.
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.chapter</strong></h2></summary>
+
+##    public.chapter
 
 Stores course chapters (collections of lessons).
 
@@ -831,12 +829,12 @@ Stores course chapters (collections of lessons).
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.chapter_lesson</strong></h2></summary>
+
+##    public.chapter_lesson
 
 Links lessons to chapters and defines order.
 
@@ -848,12 +846,12 @@ Links lessons to chapters and defines order.
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.chapter_links</strong></h2></summary>
+
+##    public.chapter_links
 
 Stores external links related to chapters, courses, and curricula.
 
@@ -867,12 +865,12 @@ Stores external links related to chapters, courses, and curricula.
 - **updated_at** — `timestamp without time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.chatbot</strong></h2></summary>
+
+##    public.chatbot
 
 Stores general chatbot configuration and payload data.
 
@@ -883,12 +881,12 @@ Stores general chatbot configuration and payload data.
 - **chatbot_doc** — `jsonb` — JSON document for chatbot logic.
 - **phonenumber** — `text` — NOT NULL. Associated phone number.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.class</strong></h2></summary>
+
+##    public.class
 
 Stores information about classes within a school.
 
@@ -908,12 +906,12 @@ Stores information about classes within a school.
 - **ops_created_by** — `uuid` — FK → `public.user(id)` (ops user who created).
 - **group_id** — `text` — WhatsApp group ID.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.class_course</strong></h2></summary>
+
+##    public.class_course
 
 Links courses to classes — defines which courses are taught in a class.
 
@@ -927,12 +925,12 @@ Links courses to classes — defines which courses are taught in a class.
 - **is_ops** — `boolean` — Default: `false`
 - **ops_created_by** — `uuid` — FK → `public.user(id)`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.class_invite_code</strong></h2></summary>
+
+##    public.class_invite_code
 
 Stores invite codes for joining classes.
 
@@ -946,12 +944,12 @@ Stores invite codes for joining classes.
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.class_user</strong></h2></summary>
+
+##    public.class_user
 
 Links users to classes with a specific role.
 
@@ -966,12 +964,12 @@ Links users to classes with a specific role.
 - **is_ops** — `boolean` — Default: `false`
 - **ops_created_by** — `uuid` — FK → `public.user(id)`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.connector_users</strong></h2></summary>
+
+##    public.connector_users
 
 Stores user information for a connector service.
 
@@ -979,12 +977,12 @@ Stores user information for a connector service.
 - **email** — `text` — NOT NULL, UNIQUE. User’s email.
 - **created_at** — `timestamp with time zone` — Default: `now()`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.course</strong></h2></summary>
+
+##    public.course
 
 Stores information about courses — groups chapters and lessons.
 
@@ -1003,12 +1001,12 @@ Stores information about courses — groups chapters and lessons.
 - **code** — `text` — Unique course code.
 - **firebase_id** — `text` — UNIQUE. Firebase ID if any.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.curriculum</strong></h2></summary>
+
+##    public.curriculum
 
 Stores educational curricula (e.g., NCERT, State Board).
 
@@ -1022,12 +1020,12 @@ Stores educational curricula (e.g., NCERT, State Board).
 - **is_deleted** — `boolean` — Default: `false`
 - **firebase_id** — `text` — Firebase ID if any.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.favorite_lesson</strong></h2></summary>
+
+##    public.favorite_lesson
 
 Links users to lessons they marked as favorites.
 
@@ -1039,12 +1037,12 @@ Links users to lessons they marked as favorites.
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.grade</strong></h2></summary>
+
+##    public.grade
 
 Stores grade levels (e.g., Grade 1, Grade 2).
 
@@ -1059,12 +1057,12 @@ Stores grade levels (e.g., Grade 1, Grade 2).
 - **test** — `text` — For testing purposes.
 - **firebase_id** — `text` — Firebase ID if any.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.issue_debug</strong></h2></summary>
+
+##    public.issue_debug
 
 Logs info to help debug issues reported by users.
 
@@ -1075,12 +1073,12 @@ Logs info to help debug issues reported by users.
 - **firebase_id** — `text` — Firebase ID if any.
 - **is_firebase** — `boolean` — True if synced from Firebase.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.language</strong></h2></summary>
+
+##    public.language
 
 Stores available languages for content and UI.
 
@@ -1095,12 +1093,12 @@ Stores available languages for content and UI.
 - **code** — `text` — Language code (e.g., 'en', 'hi').
 - **firebase_id** — `text` — Firebase ID if any.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.lesson</strong></h2></summary>
+
+##    public.lesson
 
 Stores individual learning units, games, or activities.
 
@@ -1123,12 +1121,12 @@ Stores individual learning units, games, or activities.
 - **cocos_lesson_id** — `text` — Cocos lesson ID.
 - **color** — `text` — Hex color code.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.live_quiz_room</strong></h2></summary>
+
+##    public.live_quiz_room
 
 Stores real-time live quiz session data.
 
@@ -1145,12 +1143,12 @@ Stores real-time live quiz session data.
 - **school_id** — `uuid` — NOT NULL, FK → `public.school(id)`
 - **starts_at** — `timestamp with time zone` — NOT NULL. Start time.
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2><strong>public.parent_user</strong></h2></summary>
+
+##    public.parent_user
 
 Links parent users to their children (students).
 
@@ -1164,12 +1162,12 @@ Links parent users to their children (students).
 - **is_ops** — `boolean` — Default: `false`
 - **ops_created_by** — `uuid` — FK → `public.user(id)`
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.program</h2></summary>
+
+##    public.program
 
 Stores information about high-level educational programs or initiatives.
 
@@ -1198,12 +1196,12 @@ Stores information about high-level educational programs or initiatives.
 | `is_ops` | `boolean` | True if created by an operations user. |
 | `model` | `text` | The program model. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.program_user</h2></summary>
+
+##    public.program_user
 
 Junction table linking users to specific programs and defining their role within that program.
 
@@ -1218,12 +1216,12 @@ Junction table linking users to specific programs and defining their role within
 | `is_deleted` | `boolean` | `NOT NULL`, Default: `false`. Flag for soft deletion. |
 | `is_ops` | `boolean` | True if the record was created by an operations user. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.req_new_school</h2></summary>
+
+##    public.req_new_school
 
 Stores requests from users to add a new school to the system. This acts as a moderation queue.
 
@@ -1242,12 +1240,12 @@ Stores requests from users to add a new school to the system. This acts as a mod
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 | `image` | `text` | URL of an image/document uploaded with the request. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.result</h2></summary>
+
+##    public.result
 
 Stores the outcome of a student's attempt at a lesson or assignment, including performance metrics.
 
@@ -1271,12 +1269,12 @@ Stores the outcome of a student's attempt at a lesson or assignment, including p
 | `firebase_id` | `text` | ID from Firebase, if applicable. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.reward</h2></summary>
+
+##    public.reward
 
 Stores information about periodic rewards, likely for gamification purposes.
 
@@ -1291,12 +1289,12 @@ Stores information about periodic rewards, likely for gamification purposes.
 | `weeklySticker`| `text` | Identifier or data for the weekly sticker reward. |
 | `year` | `integer` | `NOT NULL`. The year to which these rewards apply. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.saved_queries</h2></summary>
+
+##    public.saved_queries
 
 A utility table for developers or administrators to save frequently used SQL queries.
 
@@ -1306,12 +1304,12 @@ A utility table for developers or administrators to save frequently used SQL que
 | `created_at` | `timestamp without time zone` | Default: `now()` |
 | `query` | `text` | `NOT NULL`. The saved SQL query text. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.school</h2></summary>
+
+##    public.school
 
 Stores information about schools registered in the system. This is a central entity.
 
@@ -1339,12 +1337,12 @@ Stores information about schools registered in the system. This is a central ent
 | `address` | `text` | The physical address of the school. |
 | `ops_created_by`| `uuid` | **Foreign Key to `public.user(id)`**. The ops user who created the record. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.school_course</h2></summary>
+
+##    public.school_course
 
 Junction table linking which courses are available to a specific school.
 
@@ -1360,12 +1358,12 @@ Junction table linking which courses are available to a specific school.
 | `is_ops` | `boolean` | Default: `false`. True if created by an operations user. |
 | `ops_created_by`| `uuid` | **Foreign Key to `public.user(id)`**. The ops user who created the record. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.school_data</h2></summary>
+
+##    public.school_data
 
 Stores pre-populated, potentially public, data about schools, likely from a government database, identified by UDISE code.
 
@@ -1390,12 +1388,12 @@ Stores pre-populated, potentially public, data about schools, likely from a gove
 | `head_teacher` | `text` | |
 | `country` | `text` | Default: `'India'` |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.school_user</h2></summary>
+
+##    public.school_user
 
 Junction table linking users to schools with a specific role (e.g., school admin, teacher).
 
@@ -1412,12 +1410,12 @@ Junction table linking users to schools with a specific role (e.g., school admin
 | `is_ops` | `boolean` | Default: `false`. True if created by an operations user. |
 | `ops_created_by`| `uuid` | **Foreign Key to `public.user(id)`**. The ops user who created the record. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.special_users</h2></summary>
+
+##    public.special_users
 
 Designates users with special roles or permissions across the system, like super-administrators.
 
@@ -1430,12 +1428,12 @@ Designates users with special roles or permissions across the system, like super
 | `is_deleted` | `boolean` | Flag for soft deletion. |
 | `role` | `USER-DEFINED` | The special role assigned to the user. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.sticker</h2></summary>
+
+##    public.sticker
 
 Stores information about collectible stickers used for gamification and rewards.
 
@@ -1449,12 +1447,12 @@ Stores information about collectible stickers used for gamification and rewards.
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.subject</h2></summary>
+
+##    public.subject
 
 Stores academic subject areas (e.g., 'Maths', 'English', 'Kannada').
 
@@ -1469,12 +1467,12 @@ Stores academic subject areas (e.g., 'Maths', 'English', 'Kannada').
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.upload_queue</h2></summary>
+
+##    public.upload_queue
 
 Manages a queue for asynchronous processing of bulk data uploads.
 
@@ -1492,12 +1490,12 @@ Manages a queue for asynchronous processing of bulk data uploads.
 | `locked_at` | `timestamp with time zone` | The time when the lock was acquired. |
 | `locked_by` | `text` | An identifier for the worker process that locked the job. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.user</h2></summary>
+
+##    public.user
 
 The central table for storing all user profile information, including students, teachers, parents, and administrators.
 
@@ -1529,12 +1527,12 @@ The central table for storing all user profile information, including students, 
 | `learning_path` | `text` | Identifier for the user's assigned learning path. |
 | `ops_created_by`| `uuid` | The operations user who created this user record. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.user_badge</h2></summary>
+
+##    public.user_badge
 
 Junction table tracking which badges a user has earned.
 
@@ -1549,12 +1547,12 @@ Junction table tracking which badges a user has earned.
 | `is_seen` | `boolean` | Tracks if the user has seen the badge. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.user_bonus</h2></summary>
+
+##    public.user_bonus
 
 Junction table tracking bonus rewards (in the form of lessons) that a user has unlocked.
 
@@ -1569,12 +1567,12 @@ Junction table tracking bonus rewards (in the form of lessons) that a user has u
 | `is_seen` | `boolean` | Tracks if the user has seen the bonus. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.user_course</h2></summary>
+
+##    public.user_course
 
 Junction table linking users to courses, typically to signify enrollment.
 
@@ -1588,12 +1586,12 @@ Junction table linking users to courses, typically to signify enrollment.
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
-</details>
+
 
 ---
 
-<details>
-<summary><h2>public.user_sticker</h2></summary>
+
+##    public.user_sticker
 
 Junction table tracking which stickers a user has collected.
 
@@ -1608,5 +1606,8 @@ Junction table tracking which stickers a user has collected.
 | `is_seen` | `boolean` | Tracks if the user has seen the sticker. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
-</details>
-</details>
+
+
+
+
+
