@@ -1,4 +1,4 @@
-> 1. ###  Public Schema: Tables & Columns
+> 1. # Public Schema: Tables & Columns
 
 ### `public.announcement`
 Stores announcements to be sent to users.
