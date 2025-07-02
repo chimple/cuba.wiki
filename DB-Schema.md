@@ -730,29 +730,27 @@ Stores assignments given to students, linking lessons to classes or individuals.
 - **starts_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **ends_at** — `timestamp with time zone` — Due date.
 - **is_class_wise** — `boolean` — NOT NULL, Default: `false` — True if for entire class.
-- **class_id** — `uuid` — NOT NULL, FK → `public.class(id)`
-- **school_id** — `uuid` — NOT NULL, FK → `public.school(id)`
-- **lesson_id** — `uuid` — NOT NULL, FK → `public.lesson(id)`
+- **class_id** — `uuid` — NOT NULL, FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)
+- **school_id** — `uuid` — NOT NULL, FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)
+- **lesson_id** — `uuid` — NOT NULL, FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)
 - **type** — `text` — e.g., 'assignment', 'liveQuiz'.
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
-- **chapter_id** — `uuid` — FK → `public.chapter(id)`
-- **course_id** — `uuid` — FK → `public.course(id)`
+- **chapter_id** — `uuid` — FK → [`public.chapter(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter)
+- **course_id** — `uuid` — FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
 - **source** — `text` — e.g., 'chatbot'
 - **firebase_id** — `text` — Firebase ID if applicable.
 - **is_firebase** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.assignment_cart
+## public.assignment_cart
 
 A temporary holding area for a user’s selected lessons before they’re formally assigned.
 
-- **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`. Also FK → `public.user(id)`
+- **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`. Also FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 - **lessons** — `text` — List of lesson IDs (e.g., JSON array)
@@ -760,44 +758,38 @@ A temporary holding area for a user’s selected lessons before they’re formal
 - **is_firebase** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.assignment_user
+## public.assignment_user
 
 Links assignments to individual students.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **assignment_id** — `uuid` — NOT NULL, FK → `public.assignment(id)`
-- **user_id** — `uuid` — NOT NULL, FK → `public.user(id)` (student ID)
+- **assignment_id** — `uuid` — NOT NULL, FK → [`public.assignment(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment)
+- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) (student ID)
 - **created_at** — `timestamp with time zone` — Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.auto_chatbot
+## public.auto_chatbot
 
 Stores automated chatbot task data for schools.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **school_id** — `uuid` — NOT NULL, FK → `public.school(id)`
+- **school_id** — `uuid` — NOT NULL, FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)
 - **task_data** — `jsonb` — JSON payload for the chatbot task.
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.badge
+## public.badge
 
 Stores information about achievable badges for gamification.
 
@@ -810,18 +802,16 @@ Stores information about achievable badges for gamification.
 - **is_deleted** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.chapter
+## public.chapter
 
 Stores course chapters (collections of lessons).
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
 - **name** — `text` — Name of the chapter.
 - **image** — `text` — URL for chapter image.
-- **course_id** — `uuid` — FK → `public.course(id)`
+- **course_id** — `uuid` — FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
 - **sort_index** — `integer` — Display order.
 - **sub_topics** — `text` — Serialized sub-topics.
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
@@ -829,41 +819,36 @@ Stores course chapters (collections of lessons).
 - **is_deleted** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.chapter_lesson
+## public.chapter_lesson
 
 Links lessons to chapters and defines order.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **lesson_id** — `uuid` — NOT NULL, FK → `public.lesson(id)`
-- **chapter_id** — `uuid` — NOT NULL, FK → `public.chapter(id)`
+- **lesson_id** — `uuid` — NOT NULL, FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)
+- **chapter_id** — `uuid` — NOT NULL, FK → [`public.chapter(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter)
 - **sort_index** — `integer` — Order within chapter.
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.chapter_links
+## public.chapter_links
 
 Stores external links related to chapters, courses, and curricula.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
-- **chapter_id** — `uuid` — FK → `public.chapter(id)`
+- **chapter_id** — `uuid` — FK → [`public.chapter(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter)
 - **link** — `text` — External URL.
-- **curriculum_id** — `uuid` — FK → `public.curriculum(id)`
-- **course_id** — `uuid` — FK → `public.course(id)`
-- **grade_id** — `uuid` — FK → `public.grade(id)`
+- **curriculum_id** — `uuid` — FK → [`public.curriculum(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccurriculum)
+- **course_id** — `uuid` — FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
+- **grade_id** — `uuid` — FK → [`public.grade(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicgrade)
 - **updated_at** — `timestamp without time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
-
 
 
 ---
@@ -885,14 +870,14 @@ Stores general chatbot configuration and payload data.
 ---
 
 
-##    public.class
+## public.class
 
 Stores information about classes within a school.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
 - **name** — `text` — NOT NULL. Name of the class (e.g., '1', '2A').
 - **image** — `text` — URL for class image.
-- **school_id** — `uuid` — NOT NULL. FK → `public.school(id)`.
+- **school_id** — `uuid` — NOT NULL. FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
@@ -902,41 +887,37 @@ Stores information about classes within a school.
 - **is_ops** — `boolean` — Default: `false`
 - **standard** — `text` — Grade or standard of the class.
 - **academic_year** — `text` — Academic year (e.g., '2023-2024').
-- **ops_created_by** — `uuid` — FK → `public.user(id)` (ops user who created).
+- **ops_created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) (ops user who created).
 - **group_id** — `text` — WhatsApp group ID.
-
 
 
 ---
 
-
-##    public.class_course
+## public.class_course
 
 Links courses to classes — defines which courses are taught in a class.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **class_id** — `uuid` — NOT NULL. FK → `public.class(id)`
-- **course_id** — `uuid` — NOT NULL. FK → `public.course(id)`
+- **class_id** — `uuid` — NOT NULL. FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)
+- **course_id** — `uuid` — NOT NULL. FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 - **is_ops** — `boolean` — Default: `false`
-- **ops_created_by** — `uuid` — FK → `public.user(id)`
-
+- **ops_created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
 
 
 ---
 
-
-##    public.class_invite_code
+## public.class_invite_code
 
 Stores invite codes for joining classes.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
 - **code** — `integer` — NOT NULL. Numeric invite code.
 - **expires_at** — `timestamp with time zone` — NOT NULL. Expiration time.
-- **class_id** — `uuid` — NOT NULL. FK → `public.class(id)`
+- **class_id** — `uuid` — NOT NULL. FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)
 - **is_class_code** — `boolean` — Default: `true`
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
@@ -944,31 +925,27 @@ Stores invite codes for joining classes.
 - **is_firebase** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.class_user
+## public.class_user
 
 Links users to classes with a specific role.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **class_id** — `uuid` — NOT NULL. FK → `public.class(id)`
-- **user_id** — `uuid` — NOT NULL. FK → `public.user(id)`
+- **class_id** — `uuid` — NOT NULL. FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)
+- **user_id** — `uuid` — NOT NULL. FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
 - **role** — `USER-DEFINED` — NOT NULL. e.g., 'teacher', 'student', 'parent'.
 - **created_at** — `timestamp with time zone` — Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 - **is_ops** — `boolean` — Default: `false`
-- **ops_created_by** — `uuid` — FK → `public.user(id)`
-
+- **ops_created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
 
 
 ---
 
-
-##    public.connector_users
+## public.connector_users
 
 Stores user information for a connector service.
 
@@ -977,11 +954,9 @@ Stores user information for a connector service.
 - **created_at** — `timestamp with time zone` — Default: `now()`
 
 
-
 ---
 
-
-##    public.course
+## public.course
 
 Stores information about courses — groups chapters and lessons.
 
@@ -990,9 +965,9 @@ Stores information about courses — groups chapters and lessons.
 - **image** — `text` — URL for course image.
 - **description** — `text` — Description of the course.
 - **sort_index** — `integer` — Display order.
-- **subject_id** — `uuid` — FK → `public.subject(id)`
-- **grade_id** — `uuid` — FK → `public.grade(id)`
-- **curriculum_id** — `uuid` — FK → `public.curriculum(id)`
+- **subject_id** — `uuid` — FK → [`public.subject(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsubject)
+- **grade_id** — `uuid` — FK → [`public.grade(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicgrade)
+- **curriculum_id** — `uuid` — FK → [`public.curriculum(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccurriculum)
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
@@ -1001,11 +976,9 @@ Stores information about courses — groups chapters and lessons.
 - **firebase_id** — `text` — UNIQUE. Firebase ID if any.
 
 
-
 ---
 
-
-##    public.curriculum
+## public.curriculum
 
 Stores educational curricula (e.g., NCERT, State Board).
 
@@ -1020,28 +993,24 @@ Stores educational curricula (e.g., NCERT, State Board).
 - **firebase_id** — `text` — Firebase ID if any.
 
 
-
 ---
 
-
-##    public.favorite_lesson
+## public.favorite_lesson
 
 Links users to lessons they marked as favorites.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **lesson_id** — `uuid` — NOT NULL. FK → `public.lesson(id)`
-- **user_id** — `uuid` — NOT NULL. FK → `public.user(id)`
+- **lesson_id** — `uuid` — NOT NULL. FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)
+- **user_id** — `uuid` — NOT NULL. FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
 - **created_at** — `timestamp with time zone` — Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 
 
-
 ---
 
-
-##    public.grade
+## public.grade
 
 Stores grade levels (e.g., Grade 1, Grade 2).
 
@@ -1061,7 +1030,7 @@ Stores grade levels (e.g., Grade 1, Grade 2).
 ---
 
 
-##    public.issue_debug
+## public.issue_debug
 
 Logs info to help debug issues reported by users.
 
@@ -1073,11 +1042,9 @@ Logs info to help debug issues reported by users.
 - **is_firebase** — `boolean` — True if synced from Firebase.
 
 
-
 ---
 
-
-##    public.language
+## public.language
 
 Stores available languages for content and UI.
 
@@ -1093,11 +1060,9 @@ Stores available languages for content and UI.
 - **firebase_id** — `text` — Firebase ID if any.
 
 
-
 ---
 
-
-##    public.lesson
+## public.lesson
 
 Stores individual learning units, games, or activities.
 
@@ -1110,10 +1075,10 @@ Stores individual learning units, games, or activities.
 - **cocos_subject_code** — `text` — Cocos subject code.
 - **cocos_chapter_code** — `text` — Cocos chapter code.
 - **created_by** — `text` — Author/creator.
-- **subject_id** — `uuid` — FK → `public.subject(id)`
+- **subject_id** — `uuid` — FK → [`public.subject(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsubject)
 - **target_age_from** — `integer` — Min target age.
 - **target_age_to** — `integer` — Max target age.
-- **language_id** — `uuid` — FK → `public.language(id)`
+- **language_id** — `uuid` — FK → [`public.language(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclanguage)
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
@@ -1121,11 +1086,9 @@ Stores individual learning units, games, or activities.
 - **color** — `text` — Hex color code.
 
 
-
 ---
 
-
-##    public.live_quiz_room
+## public.live_quiz_room
 
 Stores real-time live quiz session data.
 
@@ -1133,40 +1096,36 @@ Stores real-time live quiz session data.
 - **created_at** — `timestamp with time zone` — Default: `now()`
 - **results** — `jsonb` — JSON of quiz results.
 - **updated_at** — `timestamp with time zone` — Last update.
-- **assignment_id** — `uuid` — NOT NULL, FK → `public.assignment(id)`
-- **class_id** — `uuid` — NOT NULL, FK → `public.class(id)`
-- **course_id** — `uuid` — NOT NULL, FK → `public.course(id)`
-- **lesson_id** — `uuid` — NOT NULL, FK → `public.lesson(id)`
+- **assignment_id** — `uuid` — NOT NULL, FK → [`public.assignment(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment)
+- **class_id** — `uuid` — NOT NULL, FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)
+- **course_id** — `uuid` — NOT NULL, FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
+- **lesson_id** — `uuid` — NOT NULL, FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)
 - **participants** — `ARRAY` — Array of participant IDs.
 - **is_deleted** — `boolean` — Default: `false`
-- **school_id** — `uuid` — NOT NULL, FK → `public.school(id)`
+- **school_id** — `uuid` — NOT NULL, FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)
 - **starts_at** — `timestamp with time zone` — NOT NULL. Start time.
-
 
 
 ---
 
-
-##    public.parent_user
+## public.parent_user
 
 Links parent users to their children (students).
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **parent_id** — `uuid` — NOT NULL. FK → `public.user(id)` (parent)
-- **student_id** — `uuid` — NOT NULL. FK → `public.user(id)` (student)
+- **parent_id** — `uuid` — NOT NULL. FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) (parent)
+- **student_id** — `uuid` — NOT NULL. FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) (student)
 - **created_at** — `timestamp with time zone` — Default: `now()`
 - **updated_at** — `timestamp with time zone` — Default: `now()`
 - **is_deleted** — `boolean` — Default: `false`
 - **is_firebase** — `boolean` — Default: `false`
 - **is_ops** — `boolean` — Default: `false`
-- **ops_created_by** — `uuid` — FK → `public.user(id)`
-
+- **ops_created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
 
 
 ---
 
-
-##    public.program
+## public.program
 
 Stores information about high-level educational programs or initiatives.
 
@@ -1196,19 +1155,18 @@ Stores information about high-level educational programs or initiatives.
 | `model` | `text` | The program model. |
 
 
-
 ---
 
 
-##    public.program_user
+## public.program_user
 
 Junction table linking users to specific programs and defining their role within that program.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `user` | `uuid` | **Foreign Key to `public.user(id)`**. The user associated with the program. |
-| `program_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.program(id)`**. The program the user is part of. |
+| `user` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The user associated with the program. |
+| `program_id` | `uuid` | `NOT NULL`, **FK → [`public.program(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicprogram)**. The program the user is part of. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `role` | `USER-DEFINED` | The user's role within the program. |
@@ -1216,18 +1174,16 @@ Junction table linking users to specific programs and defining their role within
 | `is_ops` | `boolean` | True if the record was created by an operations user. |
 
 
-
 ---
 
-
-##    public.req_new_school
+## public.req_new_school
 
 Stores requests from users to add a new school to the system. This acts as a moderation queue.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `user_id` | `uuid` | **Foreign Key to `public.user(id)`**. The user who made the request. |
+| `user_id` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The user who made the request. |
 | `name` | `text` | The name of the requested school. |
 | `state` | `text` | The state of the requested school. |
 | `district` | `text` | The district of the requested school. |
@@ -1240,75 +1196,36 @@ Stores requests from users to add a new school to the system. This acts as a mod
 | `image` | `text` | URL of an image/document uploaded with the request. |
 
 
-
 ---
 
-
-##    public.result
+## public.result
 
 Stores the outcome of a student's attempt at a lesson or assignment, including performance metrics.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `assignment_id` | `uuid` | **Foreign Key to `public.assignment(id)`**. The assignment context, if any. |
-| `lesson_id` | `uuid` | **Foreign Key to `public.lesson(id)`**. The lesson that was played. |
-| `school_id` | `uuid` | **Foreign Key to `public.school(id)`**. The school of the student at the time of play. |
+| `assignment_id` | `uuid` | **FK → [`public.assignment(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment)**. The assignment context, if any. |
+| `lesson_id` | `uuid` | **FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)**. The lesson that was played. |
+| `school_id` | `uuid` | **FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)**. The school of the student at the time of play. |
 | `score` | `integer` | The score achieved. |
-| `student_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.user(id)`**. The student who performed the activity. |
+| `student_id` | `uuid` | `NOT NULL`, **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The student who performed the activity. |
 | `correct_moves` | `integer` | Number of correct actions or answers. |
 | `time_spent` | `integer` | Time spent on the lesson in seconds. |
 | `wrong_moves` | `integer` | Number of incorrect actions or answers. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
-| `course_id` | `uuid` | **Foreign Key to `public.course(id)`**. |
-| `chapter_id` | `uuid` | **Foreign Key to `public.chapter(id)`**. |
-| `class_id` | `uuid` | **Foreign Key to `public.class(id)`**. |
+| `course_id` | `uuid` | **FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)**. |
+| `chapter_id` | `uuid` | **FK → [`public.chapter(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter)**. |
+| `class_id` | `uuid` | **FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)**. |
 | `firebase_id` | `text` | ID from Firebase, if applicable. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
 
-
 ---
 
-
-##    public.reward
-
-Stores information about periodic rewards, likely for gamification purposes.
-
-| Column Name | Data Type | Description |
-| :--- | :--- | :--- |
-| `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
-| `updated_at` | `timestamp with time zone` | Default: `now()` |
-| `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
-| `monthly` | `text` | Identifier or data for the monthly reward. |
-| `weekly` | `text` | Identifier or data for the weekly reward. |
-| `weeklySticker`| `text` | Identifier or data for the weekly sticker reward. |
-| `year` | `integer` | `NOT NULL`. The year to which these rewards apply. |
-
-
-
----
-
-
-##    public.saved_queries
-
-A utility table for developers or administrators to save frequently used SQL queries.
-
-| Column Name | Data Type | Description |
-| :--- | :--- | :--- |
-| `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `created_at` | `timestamp without time zone` | Default: `now()` |
-| `query` | `text` | `NOT NULL`. The saved SQL query text. |
-
-
-
----
-
-
-##    public.school
+## public.school
 
 Stores information about schools registered in the system. This is a central entity.
 
@@ -1316,9 +1233,9 @@ Stores information about schools registered in the system. This is a central ent
 | :--- | :--- | :--- |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `name` | `text` | `NOT NULL`. The name of the school. |
-| `group1` | `text` | state. |
-| `group2` | `text` | district |
-| `group3` | `text` | city |
+| `group1` | `text` | State. |
+| `group2` | `text` | District. |
+| `group3` | `text` | City. |
 | `image` | `text` | URL of the school's image or logo. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
@@ -1326,80 +1243,46 @@ Stores information about schools registered in the system. This is a central ent
 | `firebase_id` | `text` | ID from Firebase, if applicable. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 | `udise` | `text` | The official UDISE code for the school. |
-| `group4` | `text` | village |
-| `academic_year`| `text` | The current academic year for the school. |
+| `group4` | `text` | Village. |
+| `academic_year` | `text` | The current academic year for the school. |
 | `language` | `text` | The primary language of instruction. |
-| `student_login_type`| `USER-DEFINED` | The method students use to log in. |
+| `student_login_type` | `USER-DEFINED` | The method students use to log in. |
 | `is_ops` | `boolean` | Default: `false`. True if created by an operations user. |
-| `program_id` | `uuid` | **Foreign Key to `public.program(id)`**. The program this school is part of. |
+| `program_id` | `uuid` | **FK → [`public.program(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicprogram)**. The program this school is part of. |
 | `model` | `USER-DEFINED` | The operational model of the school. |
 | `address` | `text` | The physical address of the school. |
-| `ops_created_by`| `uuid` | **Foreign Key to `public.user(id)`**. The ops user who created the record. |
-
+| `ops_created_by` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The ops user who created the record. |
 
 
 ---
 
-
-##    public.school_course
+## public.school_course
 
 Junction table linking which courses are available to a specific school.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
-| `school_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.school(id)`**. |
-| `course_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.course(id)`**. |
+| `school_id` | `uuid` | `NOT NULL`, **FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)**. |
+| `course_id` | `uuid` | `NOT NULL`, **FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)**. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 | `is_ops` | `boolean` | Default: `false`. True if created by an operations user. |
-| `ops_created_by`| `uuid` | **Foreign Key to `public.user(id)`**. The ops user who created the record. |
-
-
-
----
-
-
-##    public.school_data
-
-Stores pre-populated, potentially public, data about schools, likely from a government database, identified by UDISE code.
-
-| Column Name | Data Type | Description |
-| :--- | :--- | :--- |
-| `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `school_name` | `text` | |
-| `district` | `text` | |
-| `village` | `text` | |
-| `udise_code` | `text` | `UNIQUE`. The key linking to external data. |
-| `state` | `text` | |
-| `block` | `text` | |
-| `cluster` | `text` | |
-| `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
-| `updated_at` | `timestamp without time zone` | Default: `now()` |
-| `instruction_medium`| `text` | (e.g.,'ENGLISH, KANNADA, HINDI') |
-| `total_teachers` | `integer` | No. of teachers are in school |
-| `pre_primary_section_available`| `boolean` | |
-| `school_type` | `text` | |
-| `classes` | `text` | |
-| `head_teachers` | `text` | |
-| `head_teacher` | `text` | |
-| `country` | `text` | Default: `'India'` |
-
+| `ops_created_by` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The ops user who created the record. |
 
 
 ---
 
-
-##    public.school_user
+## public.school_user
 
 Junction table linking users to schools with a specific role (e.g., school admin, teacher).
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
-| `school_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.school(id)`**. |
-| `user_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.user(id)`**. |
+| `school_id` | `uuid` | `NOT NULL`, **FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)**. |
+| `user_id` | `uuid` | `NOT NULL`, **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. |
 | `role` | `USER-DEFINED` | `NOT NULL`. The user's role within the school. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
@@ -1407,14 +1290,12 @@ Junction table linking users to schools with a specific role (e.g., school admin
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 | `is_ops` | `boolean` | Default: `false`. True if created by an operations user. |
-| `ops_created_by`| `uuid` | **Foreign Key to `public.user(id)`**. The ops user who created the record. |
-
+| `ops_created_by` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The ops user who created the record. |
 
 
 ---
 
-
-##    public.special_users
+## public.special_users
 
 Designates users with special roles or permissions across the system, like super-administrators.
 
@@ -1423,16 +1304,14 @@ Designates users with special roles or permissions across the system, like super
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
-| `user_id` | `uuid` | **Foreign Key to `public.user(id)`**. Default: `auth.uid()`. |
+| `user_id` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. Default: `auth.uid()`. |
 | `is_deleted` | `boolean` | Flag for soft deletion. |
 | `role` | `USER-DEFINED` | The special role assigned to the user. |
 
 
-
 ---
 
-
-##    public.sticker
+## public.sticker
 
 Stores information about collectible stickers used for gamification and rewards.
 
@@ -1447,11 +1326,9 @@ Stores information about collectible stickers used for gamification and rewards.
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 
 
-
 ---
 
-
-##    public.subject
+## public.subject
 
 Stores academic subject areas (e.g., 'Maths', 'English', 'Kannada').
 
@@ -1467,34 +1344,30 @@ Stores academic subject areas (e.g., 'Maths', 'English', 'Kannada').
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 
 
-
 ---
 
-
-##    public.upload_queue
+## public.upload_queue
 
 Manages a queue for asynchronous processing of bulk data uploads.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
-| `uploading_user` | `uuid` | The user who initiated the upload. |
+| `uploading_user` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The user who initiated the upload. |
 | `start_time` | `timestamp with time zone` | The scheduled start time for processing the job. |
 | `payload` | `jsonb` | `NOT NULL`. The data to be processed, stored in JSONB format. |
-| `status` | `text` | Default: `'pending'`. The current status of the job (e.g., 'pending', 'processing', 'completed', 'failed'). |
+| `status` | `text` | Default: `'pending'`. The current status of the job (`pending`, `processing`, `completed`, `failed`). |
 | `error` | `text` | Stores error messages if the job fails. |
-| `process_started_at`| `timestamp with time zone` | Default: `now()`. Timestamp when processing actually began. |
+| `process_started_at` | `timestamp with time zone` | Default: `now()`. Timestamp when processing actually began. |
 | `batch_number` | `bigint` | A number to group related upload jobs together. |
 | `is_locked` | `boolean` | Default: `false`. A flag to prevent concurrent processing of the same job. |
 | `locked_at` | `timestamp with time zone` | The time when the lock was acquired. |
 | `locked_by` | `text` | An identifier for the worker process that locked the job. |
 
 
-
 ---
 
-
-##    public.user
+## public.user
 
 The central table for storing all user profile information, including students, teachers, parents, and administrators.
 
@@ -1507,14 +1380,14 @@ The central table for storing all user profile information, including students, 
 | `gender` | `text` | The user's gender. |
 | `image` | `text` | URL of the user's profile picture. |
 | `avatar` | `text` | Identifier for a user's selected avatar from a predefined set. |
-| `language_id` | `uuid` | **Foreign Key to `public.language(id)`**. The user's preferred language. |
-| `curriculum_id` | `uuid` | **Foreign Key to `public.curriculum(id)`**. The user's preferred curriculum. |
+| `language_id` | `uuid` | **FK → [`public.language(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclanguage)**. The user's preferred language. |
+| `curriculum_id` | `uuid` | **FK → [`public.curriculum(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccurriculum)**. The user's preferred curriculum. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
-| `is_tc_accepted`| `boolean` | Default: `false`. Tracks if the user has accepted Terms & Conditions. |
+| `is_tc_accepted` | `boolean` | Default: `false`. Tracks if the user has accepted Terms & Conditions. |
 | `age` | `integer` | The user's age. |
-| `grade_id` | `uuid` | **Foreign Key to `public.grade(id)`**. The user's current grade. |
+| `grade_id` | `uuid` | **FK → [`public.grade(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicgrade)**. The user's current grade. |
 | `music_off` | `boolean` | Default: `false`. User preference to disable background music. |
 | `sfx_off` | `boolean` | Default: `false`. User preference to disable sound effects. |
 | `fcm_token` | `text` | Firebase Cloud Messaging token for push notifications. |
@@ -1524,21 +1397,19 @@ The central table for storing all user profile information, including students, 
 | `is_ops` | `boolean` | Default: `false`. True if the user is an operations user. |
 | `stars` | `integer` | The total number of stars the user has earned. |
 | `learning_path` | `text` | Identifier for the user's assigned learning path. |
-| `ops_created_by`| `uuid` | The operations user who created this user record. |
-
+| `ops_created_by` | `uuid` | **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)**. The operations user who created this user record. |
 
 
 ---
 
-
-##    public.user_badge
+## public.user_badge
 
 Junction table tracking which badges a user has earned.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
-| `user_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.user(id)`**. |
-| `badge_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.badge(id)`**. |
+| `user_id` | `uuid` | `NOT NULL`, **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)** |
+| `badge_id` | `uuid` | `NOT NULL`, **FK → [`public.badge(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicbadge)** |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()`. The time the badge was awarded. |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
@@ -1547,18 +1418,16 @@ Junction table tracking which badges a user has earned.
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
 
-
 ---
 
-
-##    public.user_bonus
+## public.user_bonus
 
 Junction table tracking bonus rewards (in the form of lessons) that a user has unlocked.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
-| `user_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.user(id)`**. |
-| `bonus_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.lesson(id)`**. The ID of the bonus lesson. |
+| `user_id` | `uuid` | `NOT NULL`, **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)** |
+| `bonus_id` | `uuid` | `NOT NULL`, **FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)**. The ID of the bonus lesson. |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()`. The time the bonus was awarded. |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
@@ -1567,18 +1436,16 @@ Junction table tracking bonus rewards (in the form of lessons) that a user has u
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
 
-
 ---
 
-
-##    public.user_course
+## public.user_course
 
 Junction table linking users to courses, typically to signify enrollment.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
-| `user_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.user(id)`**. |
-| `course_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.course(id)`**. |
+| `user_id` | `uuid` | `NOT NULL`, **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)** |
+| `course_id` | `uuid` | `NOT NULL`, **FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)** |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()` |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
@@ -1586,27 +1453,19 @@ Junction table linking users to courses, typically to signify enrollment.
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
 
 
-
 ---
 
-
-##    public.user_sticker
+## public.user_sticker
 
 Junction table tracking which stickers a user has collected.
 
 | Column Name | Data Type | Description |
 | :--- | :--- | :--- |
-| `user_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.user(id)`**. |
-| `sticker_id` | `uuid` | `NOT NULL`, **Foreign Key to `public.sticker(id)`**. |
+| `user_id` | `uuid` | `NOT NULL`, **FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)** |
+| `sticker_id` | `uuid` | `NOT NULL`, **FK → [`public.sticker(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsticker)** |
 | `created_at` | `timestamp with time zone` | `NOT NULL`, Default: `now()`. The time the sticker was awarded. |
 | `updated_at` | `timestamp with time zone` | Default: `now()` |
 | `is_deleted` | `boolean` | Default: `false`. Flag for soft deletion. |
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `is_seen` | `boolean` | Tracks if the user has seen the sticker. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
-
-
-
-
-
-
