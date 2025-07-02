@@ -1,4 +1,4 @@
-1. ###  Public Schema: Tables & Columns
+> 1. ###  Public Schema: Tables & Columns
 
 ### `public.announcement`
 Stores announcements to be sent to users.
@@ -701,7 +701,7 @@ Junction table tracking which stickers a user has collected.
 
 
 
-2. # Database Tables Explained
+> 2. # Database Tables Explained
 
 ## public.announcement
 
