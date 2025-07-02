@@ -1,3 +1,6 @@
+<details>
+<summary><strong>Public Schema: Tables & Columns</strong></summary>
+
 ### `public.announcement`
 Stores announcements to be sent to users.
 
@@ -696,3 +699,4 @@ Junction table tracking which stickers a user has collected.
 | `id` | `uuid` | **Primary Key**, `NOT NULL`, Default: `gen_random_uuid()` |
 | `is_seen` | `boolean` | Tracks if the user has seen the sticker. |
 | `is_firebase` | `boolean` | Default: `false`. True if synced from Firebase. |
+</details>
