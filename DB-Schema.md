@@ -705,7 +705,7 @@ Stores announcements to be sent to users.
 
 ## `public.announcement`
 
-Stores announcements to be sent to users — for example, notifications about new assignments, upcoming quizzes, reminders, or important alerts.
+Stores announcements to be sent to users — for example, notifications about new assignments, upcoming quizzes, reminders.
 
 - **id** — `uuid` — Primary Key, **NOT NULL**, Default: `gen_random_uuid()`.  
   Unique ID for each announcement.
@@ -716,7 +716,7 @@ Stores announcements to be sent to users — for example, notifications about ne
 - **message** — `text` — Detailed body or content of the announcement.  
   **Example:** `"On the event of Holi, we plan to celebrate in the Stadium."`
 
-- **type** — `text` — Category or purpose of the announcement, such as `'assignment'`, `'liveQuiz'`, `'alert'`.
+- **type** — `text` — Category or purpose of the announcement, such as `'assignment'`, `'liveQuiz'`.
 
 - **image_url** — `text` — URL for an optional image to display with the announcement.  
   **Example:** `"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Golde33443.jpg/640px-Golde33443.jpg"`
