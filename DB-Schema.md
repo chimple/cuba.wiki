@@ -703,45 +703,94 @@ Stores announcements to be sent to users.
 
 > 2. # Database Tables Explained
 
-## public.announcement
+## `public.announcement`
 
-Stores announcements to be sent to users.
+Stores announcements to be sent to users — for example, notifications about new assignments, upcoming quizzes, reminders, or important alerts.
 
-- **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **title** — `text` — The title of the announcement.
-- **message** — `text` — The main content of the announcement.
-- **type** — `text` — Type of announcement (e.g., 'assignment', 'liveQuiz')..
-- **image_url** — `text` — URL for an associated image.
-- **custom_icon** — `text` — Custom icon identifier.
-- **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
-- **send_at** — `timestamp with time zone` — The scheduled time to send.
-- **target_ids** — `ARRAY` — Array of user IDs or target groups.
+- **id** — `uuid` — Primary Key, **NOT NULL**, Default: `gen_random_uuid()`.  
+  Unique ID for each announcement.
 
+- **title** — `text` — Short headline for the announcement.  
+  **Example:** `"Holi Announcement ✅✅✅"`
+
+- **message** — `text` — Detailed body or content of the announcement.  
+  **Example:** `"On the event of Holi, we plan to celebrate in the Stadium."`
+
+- **type** — `text` — Category or purpose of the announcement, such as `'assignment'`, `'liveQuiz'`, `'alert'`.
+
+- **image_url** — `text` — URL for an optional image to display with the announcement.  
+  **Example:** `"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Golde33443.jpg/640px-Golde33443.jpg"`
+
+- **custom_icon** — `text` — Identifier for a custom icon to use instead of a default icon.  
+  **Example:** `"ic_stat_test_icon_for_19feb_v_25"`
+
+- **created_at** — `timestamp with time zone` — **NOT NULL**, Default: `now()`.  
+  Timestamp indicating when the announcement was created.
+
+- **send_at** — `timestamp with time zone` — Optional scheduled date/time when the announcement should be sent or become visible.
+
+- **target_ids** — `ARRAY` — Array of user IDs or group IDs that should receive this announcement.  
+  **Example:** `[ "ccc55fb6-65cd-40f3-8301-91a4d9aa9bec", "59c52dbd-f920-4873-b548-6b4ebaa17cb1", "ae267303-6afb-4cab-bce9-6109bca82ed8" ]`
 
 
 ---
 
-## public.assignment
+## `public.assignment`
 
-Stores assignments given to students, linking lessons to classes or individuals.
+Stores assignments given to students. Assignments can be regular homework, live quizzes, or any activity that students need to complete within a time window.
 
-- **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
-- **created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) (teacher who created it)
-- **starts_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
-- **ends_at** — `timestamp with time zone` — Due date.
-- **is_class_wise** — `boolean` — NOT NULL, Default: `false` — True if for entire class.
-- **class_id** — `uuid` — NOT NULL, FK → [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass)
-- **school_id** — `uuid` — NOT NULL, FK → [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool)
-- **lesson_id** — `uuid` — NOT NULL, FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson)
-- **type** — `text` — e.g., 'assignment', 'liveQuiz'.
-- **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
-- **updated_at** — `timestamp with time zone` — Default: `now()`
-- **is_deleted** — `boolean` — Default: `false`
-- **chapter_id** — `uuid` — FK → [`public.chapter(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter)
-- **course_id** — `uuid` — FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
-- **source** — `text` — e.g., 'chatbot'
-- **firebase_id** — `text` — Firebase ID if applicable.
-- **is_firebase** — `boolean` — Default: `false`
+This table makes it easy for schools and teachers to track **who created the assignment**, **who should receive it**, and **what lesson or course it belongs to**.
+
+---
+
+- **id** — `uuid` — Primary Key, **NOT NULL**, Default: `gen_random_uuid()`.  
+  Unique ID for each assignment record.
+
+- **created_by** — `uuid` — **Foreign Key →** [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
+  ID of the teacher or admin who created the assignment.
+
+- **starts_at** — `timestamp with time zone` — **NOT NULL**, Default: `now()`.  
+  The date and time when the assignment becomes active and visible to students.
+
+- **ends_at** — `timestamp with time zone` — Due date for the assignment.  
+  Defines when the assignment must be played by the student. After this timestamp, the assignment is considered **closed** and students can no longer play the assignment.
+
+- **is_class_wise** — `boolean` — **NOT NULL**, Default: `false`.  
+  If `true`, the assignment is sent to an entire class; if `false`, it can be sent to specific students only.
+
+- **class_id** — `uuid` — **NOT NULL**, **Foreign Key →** [`public.class(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass).  
+  The class this assignment is linked to.
+
+- **school_id** — `uuid` — **NOT NULL**, **Foreign Key →** [`public.school(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool).  
+  The school that owns this assignment record.
+
+- **lesson_id** — `uuid` — **NOT NULL**, **Foreign Key →** [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson).  
+  The lesson content that this assignment refers to.
+
+- **type** — `text` — Type or category of assignment.  
+  Examples include `'assignment'`, `'liveQuiz'`.
+
+- **created_at** — `timestamp with time zone` — **NOT NULL**, Default: `now()`.  
+  The timestamp when the assignment was created.
+
+- **updated_at** — `timestamp with time zone` — Default: `now()`.  
+  Tracks the last time this assignment was updated.
+
+- **is_deleted** — `boolean` — Default: `false`.  
+  Soft-delete flag — if `true`, the assignment is hidden but not permanently removed from the database.
+
+- **chapter_id** — `uuid` — **Foreign Key →** [`public.chapter(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter).  
+  The chapter to which this assignment belongs, if applicable.
+
+- **course_id** — `uuid` — **Foreign Key →** [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse).  
+  The course related to this assignment, if relevant.
+
+- **source** — `text` — The source of creation for the assignment, e.g., `'chatbot'`.
+
+- **firebase_id** — `text` — ID of the assignment in Firebase, if this assignment was synced from Firebase.
+
+- **is_firebase** — `boolean` — Default: `false`.  
+  `true` if this record was imported or synced from Firebase.
 
 
 ---
