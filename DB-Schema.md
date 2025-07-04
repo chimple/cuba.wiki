@@ -18,7 +18,7 @@ Stores announcements to be sent to users.
 
 
 
-### `public.assignment`
+### [`public.assignment`](https://github.com/chimple/cuba/wiki/DB-Schema#assignment)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
