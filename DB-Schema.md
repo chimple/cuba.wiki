@@ -1,6 +1,6 @@
 > 1. # Public Schema: Tables & Columns
 
-### `public.announcement`
+### [`public.announcement`](https://github.com/chimple/cuba/wiki/DB-Schema#publicannouncement-1)
 
 Stores announcements to be sent to users.
 
@@ -15,6 +15,7 @@ Stores announcements to be sent to users.
 | `created_at` | `timestamp with time zone` | `NOT NULL`, `DEFAULT now()` |
 | `send_at` | `timestamp with time zone` | `NULL` |
 | `target_ids` | `text[]` | `NULL` |
+
 
 
 ### `public.assignment`
