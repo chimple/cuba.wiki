@@ -133,7 +133,7 @@ Stores announcements to be sent to users.
 | `updated_at` | `timestamp without time zone` | `DEFAULT now()` |
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
-### [`public.chatbot`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchatbot)
+### [`public.chatbot`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchatbot-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
