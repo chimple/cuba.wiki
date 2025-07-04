@@ -18,7 +18,7 @@ Stores announcements to be sent to users.
 
 
 
-### [`public.assignment`](https://github.com/chimple/cuba/wiki/DB-Schema#assignment)
+### [`public.assignment`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -41,7 +41,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.assignment_cart`
+### [`public.assignment_cart`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment_cart-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -53,7 +53,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.assignment_user`
+### [`public.assignment_user`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment_user-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.auto_chatbot`
+### [`public.auto_chatbot`](https://github.com/chimple/cuba/wiki/DB-Schema#publicauto_chatbot-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ Stores announcements to be sent to users.
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
 
-### `public.badge`
+### [`public.badge`](https://github.com/chimple/cuba/wiki/DB-Schema#publicpublicbadge-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -91,7 +91,7 @@ Stores announcements to be sent to users.
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
 
-### `public.chapter`
+### [`public.chapter`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -106,7 +106,7 @@ Stores announcements to be sent to users.
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
 
-### `public.chapter_lesson`
+### [`public.chapter_lesson`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter_lesson-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -119,7 +119,7 @@ Stores announcements to be sent to users.
 | `id` | `uuid` | `NOT NULL`, `PRIMARY KEY`, `DEFAULT gen_random_uuid()` |
 
 
-### `public.chapter_links`
+### [`public.chapter_links`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchapter_links-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -133,7 +133,7 @@ Stores announcements to be sent to users.
 | `updated_at` | `timestamp without time zone` | `DEFAULT now()` |
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
-### `public.chatbot`
+### [`public.chatbot`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchatbot-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -145,7 +145,7 @@ Stores announcements to be sent to users.
 | `phonenumber` | `text` | `NOT NULL` |
 
 
-### `public.class`
+### [`public.class`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -166,7 +166,7 @@ Stores announcements to be sent to users.
 | `group_id` | `text` | `NULL` |
 
 
-### `public.class_course`
+### [`public.class_course`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass_course-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -181,7 +181,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `NULL`, `FOREIGN KEY → public.user(id)` |
 
 
-### `public.class_invite_code`
+### [`public.class_invite_code`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass_invite_code-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -196,7 +196,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.class_user`
+### [`public.class_user`](https://github.com/chimple/cuba/wiki/DB-Schema#publicclass_user-1) 
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
