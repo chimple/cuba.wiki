@@ -994,7 +994,7 @@ Stores **external links** related to chapters — for example, **QR** links.
 
 ---
 
-##  public.chatbot
+##  `public.chatbot`
 
 Stores general chatbot configuration and payload data.
 
@@ -1113,7 +1113,7 @@ The teacher `Mrs. Sharma` (`user_id`) is linked with the same `class_id` as `'te
 
 ---
 
-##  public.connector_users
+##  `public.connector_users`
 
 Stores user information for a connector service.
 
@@ -1346,7 +1346,7 @@ Stores live quiz room details for students doing quizzes together or individual.
 
 ---
 
-###  `public.parent_user`
+##  `public.parent_user`
 Links parent users to their children (students).  
 One row means one parent–child relationship.
 
@@ -1389,7 +1389,7 @@ One row means one parent–child relationship.
 
 ---
 
-### `public.program`
+##  `public.program`
 Stores information about high-level educational programs or initiatives.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1464,7 +1464,7 @@ Stores information about high-level educational programs or initiatives.
 
 ---
 
-###  `public.program_user`
+##  `public.program_user`
 Links users to specific programs and defines their role in that program.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1499,7 +1499,7 @@ Links users to specific programs and defines their role in that program.
 
 ---
 
-###  `public.req_new_school`
+##  `public.req_new_school`
 Stores requests from users to add a new school — used for moderation before approval.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1546,7 +1546,7 @@ Stores requests from users to add a new school — used for moderation before ap
 
 ---
 
-###  `public.result`
+##  `public.result`
 Stores the outcome of a student’s lesson or assignment attempt — tracks score, time, and performance.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1614,7 +1614,7 @@ Stores the outcome of a student’s lesson or assignment attempt — tracks scor
 
 ---
 
-###  `public.reward`
+##  `public.reward`
 Stores periodic reward info for gamification — like weekly/monthly rewards.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1648,7 +1648,7 @@ Stores periodic reward info for gamification — like weekly/monthly rewards.
 
 ---
 
-###  `public.saved_queries`
+##  `public.saved_queries`
 Stores saved SQL queries — used by admins or devs to reuse handy scripts.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1665,7 +1665,7 @@ Stores saved SQL queries — used by admins or devs to reuse handy scripts.
 
 ---
 
-###  `public.school`
+##  `public.school`
 Stores information about schools — a key entity for managing students, teachers, and classes.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1741,7 +1741,7 @@ Stores information about schools — a key entity for managing students, teacher
 
 ---
 
-###  `public.school_course`
+##  `public.school_course`
 Links which courses are available for a given school.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1783,7 +1783,7 @@ Links which courses are available for a given school.
 
 ---
 
-###  `public.school_data`
+##  `public.school_data`
 Stores detailed administrative and demographic data for schools, including UDISE linkage.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1859,7 +1859,7 @@ Stores detailed administrative and demographic data for schools, including UDISE
 
 ---
 
-###  `public.school_user`
+##  `public.school_user`
 Links a user to a school with a specific role (like `principal`, `coordinator`).
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1904,7 +1904,7 @@ Links a user to a school with a specific role (like `principal`, `coordinator`).
 
 ---
 
-###  `public.special_users`
+##  `public.special_users`
 Defines system-level special users — e.g., super admins.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1932,7 +1932,7 @@ Defines system-level special users — e.g., super admins.
 
 ---
 
-###  `public.sticker`
+##  `public.sticker`
 Stores collectible stickers for rewards/gamification.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1963,7 +1963,7 @@ Stores collectible stickers for rewards/gamification.
 
 ---
 
-###  `public.subject`
+##  `public.subject`
 Stores subjects.
 
 - **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`  
@@ -1996,7 +1996,7 @@ Stores subjects.
 
 ---
 
-###  `public.upload_queue`
+##  `public.upload_queue`
 Manages a queue for asynchronous processing of bulk data uploads in ops — useful for handling large, user batch creation, etc.
 
 - **id** — `uuid` — **Primary Key**, NOT NULL, Default: `gen_random_uuid()`  
@@ -2045,7 +2045,7 @@ Manages a queue for asynchronous processing of bulk data uploads in ops — usef
 
 ---
 
-###  `public.user`
+##  `public.user`
 The central table for storing all user profile information: students, teachers, parents, admins.
 
 - **id** — `uuid` — **Primary Key**, NOT NULL, Default: `gen_random_uuid()`  
@@ -2151,7 +2151,7 @@ The central table for storing all user profile information: students, teachers, 
 
 ---
 
-###  `public.user_badge`
+##  `public.user_badge`
 Tracks which badges a user has earned.
 
 - **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
@@ -2190,7 +2190,7 @@ Tracks which badges a user has earned.
 
 ---
 
-###  `public.user_bonus`
+##  `public.user_bonus`
 Tracks bonus lessons unlocked by the user on every month.
 
 - **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
@@ -2229,7 +2229,7 @@ Tracks bonus lessons unlocked by the user on every month.
 
 ---
 
-###  `public.user_course`
+##  `public.user_course`
 Links users to courses (enrollment).
 
 - **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
@@ -2264,7 +2264,7 @@ Links users to courses (enrollment).
 
 ---
 
-###  `public.user_sticker`
+##  `public.user_sticker`
 Tracks stickers collected by a user.
 
 - **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
