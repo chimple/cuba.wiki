@@ -212,7 +212,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `NULL`, `FOREIGN KEY → public.user(id)` |
 
 
-### `public.connector_users`
+### [`public.connector_users`](https://github.com/chimple/cuba/wiki/DB-Schema#publicconnector_users-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -221,7 +221,7 @@ Stores announcements to be sent to users.
 | `created_at` | `timestamp with time zone` | `DEFAULT now()` |
 
 
-### `public.course`
+### [`public.course`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse-1) 
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -241,7 +241,7 @@ Stores announcements to be sent to users.
 | `firebase_id` | `text` | `NULL` |
 
 
-### `public.curriculum`
+### [`public.curriculum`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccurriculum-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -256,7 +256,7 @@ Stores announcements to be sent to users.
 | `firebase_id` | `text` | `NULL` |
 
 
-### `public.favorite_lesson`
+### [`public.favorite_lesson`](https://github.com/chimple/cuba/wiki/DB-Schema#publicfavorite_lesson-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -269,7 +269,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.grade`
+### [`public.grade`](https://github.com/chimple/cuba/wiki/DB-Schema#publicgrade-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -285,7 +285,7 @@ Stores announcements to be sent to users.
 | `firebase_id` | `text` | `NULL` |
 
 
-### `public.issue_debug`
+### [`public.issue_debug`](https://github.com/chimple/cuba/wiki/DB-Schema#publicissue_debug-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -297,7 +297,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `NULL` |
 
 
-### `public.language`
+### [`public.language`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclanguage-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -313,7 +313,7 @@ Stores announcements to be sent to users.
 | `firebase_id` | `text` | `NULL` |
 
 
-### `public.lesson`
+### [`public.lesson`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -337,7 +337,7 @@ Stores announcements to be sent to users.
 | `color` | `text` | `NULL` |
 
 
-### `public.live_quiz_room`
+### [`public.live_quiz_room`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclive_quiz_room-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -355,7 +355,7 @@ Stores announcements to be sent to users.
 | `starts_at` | `timestamp with time zone` | `NOT NULL` |
 
 
-### `public.parent_user`
+### [`public.parent_user`](https://github.com/chimple/cuba/wiki/DB-Schema#publicparent_user-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -370,7 +370,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
 
 
-### `public.program`
+### [`public.program`](https://github.com/chimple/cuba/wiki/DB-Schema#publicprogram-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -398,7 +398,7 @@ Stores announcements to be sent to users.
 | `model` | `text` | `NULL` |
 
 
-### `public.program_user`
+### [`public.program_user`](https://github.com/chimple/cuba/wiki/DB-Schema#publicprogram_user-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -412,7 +412,7 @@ Stores announcements to be sent to users.
 | `is_ops` | `boolean` | `NULL` |
 
 
-### `public.req_new_school`
+### [`public.req_new_school`](https://github.com/chimple/cuba/wiki/DB-Schema#publicreq_new_school-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -430,7 +430,7 @@ Stores announcements to be sent to users.
 | `image` | `text` | `NULL` |
 
 
-### `public.result`
+### [`public.result`](https://github.com/chimple/cuba/wiki/DB-Schema#publicresult-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -453,7 +453,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.reward`
+### [`public.reward`](https://github.com/chimple/cuba/wiki/DB-Schema#publicreward-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -467,7 +467,7 @@ Stores announcements to be sent to users.
 | `year` | `integer` | `NOT NULL` |
 
 
-### `public.saved_queries`
+### [`public.saved_queries`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsaved_queries-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -476,7 +476,7 @@ Stores announcements to be sent to users.
 | `query` | `text` | `NOT NULL` |
 
 
-### `public.school`
+### [`public.school`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -503,7 +503,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
 
 
-### `public.school_course`
+### [`public.school_course`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool_course-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -518,7 +518,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
 
 
-### `public.school_data`
+### [`public.school_data`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool_data-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -542,7 +542,7 @@ Stores announcements to be sent to users.
 | `country` | `text` | `DEFAULT 'India'` |
 
 
-### `public.school_user`
+### [`public.school_user`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool_user-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -558,7 +558,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
 
 
-### `public.special_users`
+### [`public.special_users`](https://github.com/chimple/cuba/wiki/DB-Schema#publicspecial_users-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -570,7 +570,7 @@ Stores announcements to be sent to users.
 | `role` | `USER-DEFINED` | `NULL` |
 
 
-### `public.sticker`
+### [`public.sticker`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsticker-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -583,7 +583,7 @@ Stores announcements to be sent to users.
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
 
-### `public.subject`
+### [`public.subject`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsubject-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -597,7 +597,7 @@ Stores announcements to be sent to users.
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
 
-### `public.upload_queue`
+### [`public.upload_queue`](https://github.com/chimple/cuba/wiki/DB-Schema#publicupload_queue-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -614,7 +614,7 @@ Stores announcements to be sent to users.
 | `locked_by` | `text` | `NULL` |
 
 
-### `public.user`
+### [`public.user`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -645,7 +645,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
 
 
-### `public.user_badge`
+### [`public.user_badge`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser_badge-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -659,7 +659,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.user_bonus`
+### [`public.user_bonus`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser_bonus-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -673,7 +673,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.user_course`
+### [`public.user_course`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser_course-1)  
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -686,7 +686,7 @@ Stores announcements to be sent to users.
 | `is_firebase` | `boolean` | `DEFAULT false` |
 
 
-### `public.user_sticker`
+### [`public.user_sticker`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser_sticker-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
