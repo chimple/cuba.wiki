@@ -133,7 +133,7 @@ Stores announcements to be sent to users.
 | `updated_at` | `timestamp without time zone` | `DEFAULT now()` |
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
-### [`public.chatbot`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchatbot-1)
+### [`public.chatbot`](https://github.com/chimple/cuba/wiki/DB-Schema#publicchatbot)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
@@ -994,6 +994,18 @@ Stores **external links** related to chapters — for example, **QR** links.
 
 ---
 
+##  public.chatbot
+
+Stores general chatbot configuration and payload data.
+
+- **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
+- **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`
+- **updated_at** — `timestamp with time zone` — Default: `now()`
+- **is_deleted** — `boolean` — Default: `false`
+- **chatbot_doc** — `jsonb` — JSON document for chatbot logic.
+- **phonenumber** — `text` — NOT NULL. Associated phone number(Example., `919876543210`).
+
+---
 
 ## `public.class`
 
@@ -1100,6 +1112,17 @@ His mother `Meera` (`user_id`) might be linked with the same `class_id` but as `
 The teacher `Mrs. Sharma` (`user_id`) is linked with the same `class_id` as `'teacher'`._
 
 ---
+
+##  public.connector_users
+
+Stores user information for a connector service.
+
+- **id** — `uuid` — Primary Key, NOT NULL, Default: `gen_random_uuid()`
+- **email** — `text` — NOT NULL, UNIQUE. User’s email which is there in user table(Example., `abc@gmail.com`).
+- **created_at** — `timestamp with time zone` — Default: `now()`
+
+---
+
 
 ## `public.course`
 
