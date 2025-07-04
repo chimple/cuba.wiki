@@ -78,7 +78,7 @@ Stores announcements to be sent to users.
 | `is_deleted` | `boolean` | `DEFAULT false` |
 
 
-### [`public.badge`](https://github.com/chimple/cuba/wiki/DB-Schema#publicpublicbadge-1)
+### [`public.badge`](https://github.com/chimple/cuba/wiki/DB-Schema#publicbadge-1)
 
 | Column Name | Data Type | Constraints / Default |
 | :--- | :--- | :--- |
