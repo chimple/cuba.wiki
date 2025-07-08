@@ -1354,7 +1354,7 @@ One row means one parent–child relationship.
   Unique ID for this parent-child link.
   _Example: `'b1a2c3d4-5678-90ef-abcd-1234567890ab'`_
 
-- **parent_id** — `uuid` — NOT NULL. FK → `public.user(id)` (parent)(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
+- **parent_id** — `uuid` — NOT NULL. FK → [`public.user(id)`] (parent)(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
   The parent’s user ID.  
   _Example: `'1e2d3c4b-5678-90ab-cdef-1234567890ab'`_
 
