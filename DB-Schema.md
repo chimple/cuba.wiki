@@ -1354,11 +1354,11 @@ One row means one parent–child relationship.
   Unique ID for this parent-child link.
   _Example: `'b1a2c3d4-5678-90ef-abcd-1234567890ab'`_
 
-- **parent_id** — `uuid` — NOT NULL. FK → [`public.user(id)`] (parent)(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
+- **parent_id** — `uuid` — NOT NULL. FK → (parent) [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
   The parent’s user ID.  
   _Example: `'1e2d3c4b-5678-90ab-cdef-1234567890ab'`_
 
-- **student_id** — `uuid` — NOT NULL. FK → `public.user(id)` (student)(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
+- **student_id** — `uuid` — NOT NULL. FK → (student) [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
   The child’s user ID.  
   _Example: `'2f3e4d5c-6789-01bc-def0-2345678901bc'`_
 
@@ -2154,11 +2154,11 @@ The central table for storing all user profile information: students, teachers, 
 ##  `public.user_badge`
 Tracks which badges a user has earned.
 
-- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
+- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
   The user who owns the badge.  
   _Example: `'user-uuid-1234'`_
 
-- **badge_id** — `uuid` — NOT NULL, FK → [`public.badge(id)`]  
+- **badge_id** — `uuid` — NOT NULL, FK → [`public.badge(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicbadge) 
   The badge awarded.  
   _Example: `'badge-uuid-9876'`_
 
@@ -2193,11 +2193,11 @@ Tracks which badges a user has earned.
 ##  `public.user_bonus`
 Tracks bonus lessons unlocked by the user on every month.
 
-- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
+- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser) 
   User receiving the bonus.  
   _Example: `'user-uuid-1234'`_
 
-- **bonus_id** — `uuid` — NOT NULL, FK → [`public.lesson(id)`]  
+- **bonus_id** — `uuid` — NOT NULL, FK → [`public.lesson(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclesson) 
   Bonus lesson ID.  
   _Example: `'lesson-uuid-abc123'`_
 
@@ -2232,11 +2232,11 @@ Tracks bonus lessons unlocked by the user on every month.
 ##  `public.user_course`
 Links users to courses (enrollment).
 
-- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
+- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
   student enrolled.  
   _Example: `'user-uuid-5555'`_
 
-- **course_id** — `uuid` — NOT NULL, FK → [`public.course(id)`]  
+- **course_id** — `uuid` — NOT NULL, FK → [`public.course(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccourse)
   Course enrolled for the students.  
   _Example: `'course-uuid-9999'`_
 
@@ -2267,11 +2267,11 @@ Links users to courses (enrollment).
 ##  `public.user_sticker`
 Tracks stickers collected by a user.
 
-- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`]  
+- **user_id** — `uuid` — NOT NULL, FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)
   Student who owns the sticker.  
   _Example: `'user-uuid-5555'`_
 
-- **sticker_id** — `uuid` — NOT NULL, FK → [`public.sticker(id)`]  
+- **sticker_id** — `uuid` — NOT NULL, FK → [`public.sticker(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsticker)
   Sticker awarded.  
   _Example: `'sticker-uuid-7777'`_
 
