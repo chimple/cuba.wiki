@@ -1354,11 +1354,11 @@ One row means one parent–child relationship.
   Unique ID for this parent-child link.
   _Example: `'b1a2c3d4-5678-90ef-abcd-1234567890ab'`_
 
-- **parent_id** — `uuid` — NOT NULL. FK → `public.user(id)` (parent).  
+- **parent_id** — `uuid` — NOT NULL. FK → `public.user(id)` (parent)(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
   The parent’s user ID.  
   _Example: `'1e2d3c4b-5678-90ab-cdef-1234567890ab'`_
 
-- **student_id** — `uuid` — NOT NULL. FK → `public.user(id)` (student).  
+- **student_id** — `uuid` — NOT NULL. FK → `public.user(id)` (student)(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser).  
   The child’s user ID.  
   _Example: `'2f3e4d5c-6789-01bc-def0-2345678901bc'`_
 
@@ -1382,7 +1382,7 @@ One row means one parent–child relationship.
   `true` if created by an operations user.
   _Example: `false`_
 
-- **ops_created_by** — `uuid` — FK → `public.user(id)`  
+- **ops_created_by** — `uuid` — FK → `public.user(id)`(https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)  
   The ops user who created this link.
   _Example: `'3c4d5e6f-7890-12ab-cdef-3456789012cd'`_
 
