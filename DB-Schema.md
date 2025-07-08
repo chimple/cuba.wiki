@@ -642,7 +642,7 @@ Stores announcements to be sent to users.
 | `is_ops` | `boolean` | `DEFAULT false` |
 | `stars` | `integer` | `NULL` |
 | `learning_path` | `text` | `NULL` |
-| `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
+| `ops_created_by` | `uuid` |`public.user(id)` |
 
 
 ### [`public.user_badge`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser_badge-1)  
@@ -2076,11 +2076,11 @@ The central table for storing all user profile information: students, teachers, 
   user’s selected avatar.  
   _Example: `'owl'`_
 
-- **language_id** — `uuid` — FK → [`public.language(id)`]  
+- **language_id** — `uuid` — FK → [`public.language(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclanguage)
   Preferred language.  
   _Example: `'lang-uuid-aaaa-bbbb-cccc-ddddeeeeefff'`_
 
-- **curriculum_id** — `uuid` — FK → [`public.curriculum(id)`]  
+- **curriculum_id** — `uuid` — FK → [`public.curriculum(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiccurriculum)
   Curriculum preference.  
   _Example: `'curriculum-uuid-1234'`_
 
@@ -2104,7 +2104,7 @@ The central table for storing all user profile information: students, teachers, 
   Age of the student.  
   _Example: `4`_
 
-- **grade_id** — `uuid` — FK → [`public.grade(id)`]  
+- **grade_id** — `uuid` — FK → [`public.grade(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicgrade)
   Current grade of student.  
   _Example: `'grade-uuid-9999-8888'`_
 
@@ -2144,7 +2144,7 @@ The central table for storing all user profile information: students, teachers, 
   ID for assigned learning path.  
   _Example: `'"courses":{"courseList":[{"path_id":"87b1b637-9e2a-465e-b962-8e4b233e75ae","course_id":"63e40488-3c1a-47ab-aa8a-6f07ad21709f","subject_id":"54abf22e-7102-4e14-915b-acd8eab47d56","path":[{"lesson_id":"59cfd524-4a11-4246-a7aa-bbb37f068fd1","chapter_id":"6500f059-c866-446b-a669-ccc1a82225e6"},{"lesson_id":"9e4aa671-074a-4855-a064-640300855a5e",}]}'`_
 
-- **ops_created_by** — `uuid` — FK → [`public.user(id)`]  
+- **ops_created_by** — `uuid` → [`public.user(id)`]  
   Admin user who created this record.  
   _Example: `'ops-user-uuid-5555'`_
 
