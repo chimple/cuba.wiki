@@ -730,7 +730,7 @@ Stores announcements to be sent to users — for example, notifications about ne
 
 - **send_at** — `timestamp with time zone` — Optional scheduled date/time when the announcement should be sent or become visible.
 
-- **target_ids** — `ARRAY` — Array of user IDs or group IDs that should receive this announcement.  
+- **target_ids** — `ARRAY` — Array of class IDs that should receive this announcement.  
   **Example:** `[ "ccc55fb6-65cd-40f3-8301-91a4d9aa9bec", "59c52dbd-f920-4873-b548-6b4ebaa17cb1", "ae267303-6afb-4cab-bce9-6109bca82ed8" ]`
 
 
