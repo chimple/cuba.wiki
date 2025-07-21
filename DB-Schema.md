@@ -39,6 +39,7 @@ Stores announcements to be sent to users.
 | `source` | `text` | `NULL` |
 | `firebase_id` | `text` | `NULL` |
 | `is_firebase` | `boolean` | `DEFAULT false` |
+| `batch_id` | `text` | `NULL` |
 
 
 ### [`public.assignment_cart`](https://github.com/chimple/cuba/wiki/DB-Schema#publicassignment_cart-1)
@@ -792,6 +793,9 @@ This table makes it easy for schools and teachers to track **who created the ass
 
 - **is_firebase** — `boolean` — Default: `false`.  
   `true` if this record was imported or synced from Firebase.
+
+- **batch_id** — `text` — Optional batch identifier for grouped assignments.  
+  Used to group multiple assignments that were created in one action. Enables tracking assignment sets and generating deep links that point to grouped assignments.
 
 
 ---
