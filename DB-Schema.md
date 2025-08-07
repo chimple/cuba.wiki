@@ -495,7 +495,7 @@ Stores announcements to be sent to users.
 | `udise` | `text` | `NULL` |
 | `group4` | `text` | `NULL` |
 | `academic_year` | `text` | `NULL` |
-| `language` | `text` | `NULL` |
+| `language_id` | `uuid` | `FOREIGN KEY → public.language(id)` |
 | `student_login_type` | `USER-DEFINED` | `NULL` |
 | `is_ops` | `boolean` | `DEFAULT false` |
 | `program_id` | `uuid` | `FOREIGN KEY → public.program(id)` |
@@ -1719,7 +1719,8 @@ Stores information about schools — a key entity for managing students, teacher
 - **academic_year** — `text` — The current academic year for this school.  
   _Example: `'2025-2026'`_
 
-- **language** — `text` — The main language of instruction.  
+- **language** — `text` — FK → [`public.language(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publiclanguage)  
+  The main language of instruction for the school.  
   _Example: `'English'`_
 
 - **student_login_type** — `USER-DEFINED` — How students log in.  
