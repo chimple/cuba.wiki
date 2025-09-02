@@ -1492,7 +1492,7 @@ Links users to specific programs and defines their role in that program.
   _Example: `'2024-07-02T12:30:00+00:00'`_
 
 - **role** — `USER-DEFINED` — User’s role within the program.  
-  _Example: `'program_manager'`, `'operational_director'`, `'field_coordinator'`_
+  _Example: `'program_manager'`, `'field_coordinator'`_
 
 - **is_deleted** — `boolean` — NOT NULL, Default: `false`  
   Soft delete flag — `true` means marked deleted but kept for history.  
@@ -1880,7 +1880,7 @@ Links a user to a school with a specific role (like `principal`, `coordinator`).
   _Example: `'user-uuid-1111-2222-3333-444455556666'`_
 
 - **role** — `USER-DEFINED` — NOT NULL. The user’s role.  
-  _Example: `'principal'`, `'coordinator'`, `'sponser'`_
+  _Example: `'principal'`, `'coordinator'`, `'sponser'`, `'field_coordinator'`_
 
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`  
   When this user was linked to the school.  
