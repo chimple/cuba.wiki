@@ -1494,6 +1494,14 @@ Links users to specific programs and defines their role in that program.
 - **role** — `USER-DEFINED` — User’s role within the program.  
   _Example: `'program_manager'`, `'field_coordinator'`_
 
+  **`program_manager`** — A manager responsible for a program.  
+  - Has access only to the schools that are connected to the program they manage  
+  - Cannot access schools outside of the program scope  
+
+  **`field_coordinator`** — A coordinator working under a program.  
+  - Assigned to specific schools within a block  
+  - Has access only to the schools they are directly assigned to  
+
 - **is_deleted** — `boolean` — NOT NULL, Default: `false`  
   Soft delete flag — `true` means marked deleted but kept for history.  
   _Example: `false`_
@@ -1882,6 +1890,22 @@ Links a user to a school with a specific role (like `principal`, `coordinator`).
 - **role** — `USER-DEFINED` — NOT NULL. The user’s role.  
   _Example: `'principal'`, `'coordinator'`, `'sponser'`, `'field_coordinator'`_
 
+  **`principal`** — Head of the school.  
+  - Can create classes  
+  - Can add courses to classes  
+  - Can edit class-related details  
+
+  **`coordinator`** — Supports the principal.  
+  - Has the **same access as principal** (class creation, course management, and editing)  
+
+  **`sponsor`** — External supporter (individual or organization).  
+  - **View-only access** to school data and reports  
+  - Cannot create or edit classes/courses  
+
+  **`field_coordinator`** — Works across multiple schools.  
+  - Has the **same access as principal**, but **restricted only to the schools they are assigned to**  
+
+
 - **created_at** — `timestamp with time zone` — NOT NULL, Default: `now()`  
   When this user was linked to the school.  
   _Example: `'2025-07-02T11:30:00Z'`_
@@ -1933,6 +1957,10 @@ Defines system-level special users — e.g., super admins.
 
 - **role** — `USER-DEFINED` — The special role name.  
   _Example: `'super_admin'`, `'operational_director'`_
+
+  **`super_admin`** — System-level administrator with **full access** across all programs, schools, and users.  
+
+  **`operational_director`** — Senior oversight role with **full access** across all programs, schools, and users.  
 
 
 ---
