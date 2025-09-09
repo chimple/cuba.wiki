@@ -502,6 +502,8 @@ Stores announcements to be sent to users.
 | `model` | `USER-DEFINED` | `NULL` |
 | `address` | `text` | `NULL` |
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
+| `status` | `USER-DEFINED` | `NULL` |
+| `key_contacts` | `jsonb` | `NULL` |
 
 
 ### [`public.school_course`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool_course-1)  
@@ -1751,6 +1753,12 @@ Stores information about schools — a key entity for managing students, teacher
 - **ops_created_by** — `uuid` — FK → [`public.user(id)`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser)  
   User ID of the operations person who created this record.  
   _Example: `'ops-9999-8888-7777-666655554444'`_
+
+- **status** — `USER-DEFINED` — The status of the school whether the school is active, rejected or migrated.
+  _Example: `'active'`,`'rejected'`,`'requested'`,`'migrated'`_
+
+- **key_contacts** — `jsonb` — Contact details of the school requested user.  
+  _Example: `'[{"name": "Ajax","phone": 9876543210}]'`_
 
 ---
 
