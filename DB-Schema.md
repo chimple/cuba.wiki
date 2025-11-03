@@ -504,6 +504,7 @@ Stores announcements to be sent to users.
 | `ops_created_by` | `uuid` | `FOREIGN KEY → public.user(id)` |
 | `status` | `USER-DEFINED` | `NULL` |
 | `key_contacts` | `jsonb` | `NULL` |
+| `whatsapp_bot_number` | `text` | `NULL` |
 
 
 ### [`public.school_course`](https://github.com/chimple/cuba/wiki/DB-Schema#publicschool_course-1)  
@@ -1759,6 +1760,9 @@ Stores information about schools — a key entity for managing students, teacher
 
 - **key_contacts** — `jsonb` — Contact details of the school requested user.  
   _Example: `'[{"name": "Ajax","phone": 9876543210}]'`_
+
+- **whatsapp_bot_number** — `text` — Stores a whatsapp bot number for the school.  
+  _Example: `'919876543210'`_
 
 ---
 
