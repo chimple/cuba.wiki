@@ -468,6 +468,23 @@ Stores announcements to be sent to users.
 | `year` | `integer` | `NOT NULL` |
 
 
+### [`public.rive_reward`](https://github.com/chimple/cuba/wiki/DB-Schema#publicrive_reward-1)
+
+| Column Name | Data Type | Constraints / Default |
+| :--- | :--- | :--- |
+| `id` | `uuid` | `NOT NULL`, `PRIMARY KEY`, `DEFAULT gen_random_uuid()` |
+| `accessory_name` | `text` | `NOT NULL` |
+| `state_machine` | `text` | `NULL` |
+| `state_number_input` | `integer` | `NULL` |
+| `animation_name` | `text` | `NOT NULL` |
+| `is_deleted` | `boolean` | `DEFAULT false` |
+| `created_at` | `timestamp without time zone` | `DEFAULT now()` |
+| `updated_at` | `timestamp without time zone` | `DEFAULT now()` |
+| `state_input_name` | `text` | `NULL` |
+| `type` | `public.rive_type` | `NOT NULL`, `DEFAULT 'normal'::rive_type` |
+| `max_state_value` | `bigint` | `NOT NULL`, `DEFAULT 8` |
+
+
 ### [`public.saved_queries`](https://github.com/chimple/cuba/wiki/DB-Schema#publicsaved_queries-1)  
 
 | Column Name | Data Type | Constraints / Default |
@@ -647,6 +664,7 @@ Stores announcements to be sent to users.
 | `stars` | `integer` | `NULL` |
 | `learning_path` | `text` | `NULL` |
 | `ops_created_by` | `uuid` |`public.user(id)` |
+| `reward` | `text` | `NULL` |
 
 
 ### [`public.user_badge`](https://github.com/chimple/cuba/wiki/DB-Schema#publicuser_badge-1)  
@@ -1663,6 +1681,57 @@ Stores periodic reward info for gamification — like weekly/monthly rewards.
 
 ---
 
+
+## `public.rive_reward`
+Stores metadata for Rive animation rewards such as accessories, states, and animations used in the app.
+
+- **id** — `uuid` — **Primary Key**, NOT NULL, Default: `extensions.uuid_generate_v4()`  
+  Unique identifier for each reward entry.  
+  _Example: `'bccb729a-299b-48ff-af5a-5bd1e476dde6'`_
+
+- **accessory_name** — `text` — NOT NULL  
+  Name of the accessory or item associated with the Rive animation.  
+  _Example: `'YellowHat'`_
+
+- **state_machine** — `text`  
+  Name of the Rive state machine controlling animation logic.  
+  _Example: `'State Machine 3'`_
+
+- **state_number_input** — `integer`  
+  Numeric input value representing a particular animation state.  
+  _Example: `1`_
+
+- **animation_name** — `text` — NOT NULL  
+  Name of the animation sequence used in Rive.  
+  _Example: `'idh1'`_
+
+- **is_deleted** — `boolean` — Default: `false`  
+  Marks a reward as soft-deleted without removing it from the database.  
+  _Example: `false`_
+
+- **created_at** — `timestamp without time zone` — Default: `now()`  
+  Timestamp when the reward entry was created.  
+  _Example: `'2025-09-10 10:16:04.454505'`_
+
+- **updated_at** — `timestamp without time zone` — Default: `now()`  
+  Timestamp when the reward entry was last updated.  
+  _Example: `'2025-09-10 10:16:04.454505'`_
+
+- **state_input_name** — `text`  
+  The name of the state input in the Rive file, usually matching a numeric control parameter.  
+  _Example: `'Number 2'`_
+
+- **type** — `public.rive_type` — NOT NULL, Default: `'normal'::rive_type`  
+  The category or type of reward, referencing a custom PostgreSQL enum (`rive_type`).  
+  _Example: `'celebrating'`_
+
+- **max_state_value** — `bigint` — NOT NULL, Default: `8`  
+  The maximum possible state value used in the Rive animation input.  
+  _Example: `31`_
+
+---
+
+
 ##  `public.saved_queries`
 Stores saved SQL queries — used by admins or devs to reuse handy scripts.
 
@@ -2192,6 +2261,15 @@ The central table for storing all user profile information: students, teachers, 
 - **ops_created_by** — `uuid` → [`public.user(id)`]  
   Admin user who created this record.  
   _Example: `'ops-user-uuid-5555'`_
+
+- **reward** — `text`  
+  JSON object containing reward information (e.g., last received reward and timestamp).  
+  _Example:_  
+  ```json
+   {
+    "reward_id": "262cc636-3618-4736-a7f6-dd253b990a5c",
+    "timestamp": "2025-10-24T09:49:13.018Z"
+   }
 
 
 ---
